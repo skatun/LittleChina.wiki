@@ -1,10 +1,10 @@
 # Welcome to the LittleChina wiki!
 This is the updated wiki for our beloved home. Here we will gather all the links and documents necessary to operate our home safely and easy..
 
-#The different systems
+# The different systems
 So the whole home is done around openhab and here are links to the wikis to do just so
 
-* [Lights](Lights.md)
+* [Lights](Lights)
 * HVAC
 * Heating
 * Environment
