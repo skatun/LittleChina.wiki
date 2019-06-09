@@ -4,7 +4,7 @@ This is the updated wiki for our beloved home. Here we will gather all the links
 #The different systems
 So the whole home is done around openhab and here are links to the wikis to do just so
 
-* Lights
+* [Lights](Lights.md)
 * HVAC
 * Heating
 * Environment
