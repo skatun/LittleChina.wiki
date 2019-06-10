@@ -1,4 +1,4 @@
-#AirBNB
+# AirBNB
 Over the last few years we have rented the flat out over Airbnb with mixed results
 
 The manual for the flat can be found here
