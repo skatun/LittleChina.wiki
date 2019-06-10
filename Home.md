@@ -12,6 +12,7 @@ So the whole home is done around openhab and here are links to the wikis to do j
 * Door
 * Media
 * Appliances
+* 
 * [AirBnB](AirBnb)
 * Miscellaneous
 
