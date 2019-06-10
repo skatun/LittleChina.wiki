@@ -7,7 +7,7 @@ So the whole home is done around openhab and here are links to the wikis to do j
 * [Lights](Lights)
 * HVAC
 * Heating
-* Environment
+* [Environment](Environment)
 * Plants
 * Door
 * Media
