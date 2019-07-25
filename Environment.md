@@ -4,6 +4,7 @@ We do have several sensor that check's that the enviroment is at is should.
 
 According to a conference arranged by Tekna it is recommended to keep the humidity at :
 
+
 | Winter | 20 - 40% |
 | Summer | 40 - 60% |
 
