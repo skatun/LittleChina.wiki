@@ -35,7 +35,9 @@ Modbus to cummincate with the systemAir
 Dampers to control airflow to different rooms...
 
 ## Rule
+
 `
+
 rule "Adjust Fan"
 when
     Item Bathroom_Scene changed or 
@@ -112,7 +114,6 @@ then
 
 
 end
-
 
 `
 
