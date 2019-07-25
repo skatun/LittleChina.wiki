@@ -36,7 +36,7 @@ Dampers to control airflow to different rooms...
 
 ## Rule
 
-`
+`csv
 
 rule "Adjust Fan"
 when
