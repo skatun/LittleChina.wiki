@@ -9,8 +9,10 @@ According to a conference arranged by Tekna it is recommended to keep the humidi
 | git status | List all new or modified files |
 | git diff | Show file differences that haven't been staged |
 
-| Winter | 20 - 40% |
-| Summer | 40 - 60% |
+| Season | Value |
+| --- | --- |
+| Winter | 20 - 40 |
+| Summer | 40 - 60 |
 
 If it locally gets more then 80%  humidity then moisture hazard will occur. The HVAC will help keep the values at correct value and the sensor to report this are Netatmo indoor modules.
 
