@@ -18,7 +18,7 @@ When lots of people are in confined space, the environment can become hot and st
 Indoor air pollution coupled with bad ventilation can lead to a number of health problems including headaches, allergies, asthma, rashes and sinusitis. All of which can be avoided with the installation of a good ventilation system.
 
 ## Laws
-In modern homes today it is required that you change the air inside out at least every 
+In modern homes today it is required that you change the air with at least 1.2m^3 per hour per m^2 of floor area. For bedroom at least 26 m^3 per hour. So I have a 69sqm flat which then gives me 82.8m^3. So my system is SystemAir150 which full fill these [requirements](https://dibk.no/byggereglene/byggteknisk-forskrift-tek17/13/i/13-2/). However in my opinion its better to actual measure the environment and then adjust the ventilation thereafter. Here openhab comes to play.
 
-1,2 m3 per time per m2 gulvareal
-This is described in detail [https://dibk.no/byggereglene/byggteknisk-forskrift-tek17/13/i/13-2/] 
+## Sensors
+
