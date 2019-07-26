@@ -48,7 +48,7 @@ What are safe levels of CO and CO2 in rooms?
 
 ## Rule
 
-`csv
+``` Java
 
 rule "Adjust Fan"
 when
@@ -127,5 +127,5 @@ then
 
 end
 
-`
+```
 
