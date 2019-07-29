@@ -58,7 +58,7 @@ What are safe levels of CO and CO2 in rooms?
 |CO2 level above 1400ppm and below 2500ppm and night|2|
 |CO2 level above 2500ppm and night|3|
 |Bathroom light change to On |3 for 180s|
-|Livingroom light change to cooking||3 for 30min|
+|Livingroom light change to cooking|3 for 30min|
 
 
 ## Rule
