@@ -57,6 +57,9 @@ What are safe levels of CO and CO2 in rooms?
 |CO2 level above 1400ppm and day|3|
 |CO2 level above 1400ppm and below 2500ppm and night|2|
 |CO2 level above 2500ppm and night|3|
+|Bathroom light change to On |3 for 180s|
+|Livingroom light change to cooking||3 for 30min|
+
 
 ## Rule
 
@@ -74,69 +77,48 @@ when
 then
     logInfo("Notification", "Fan rule")
     // we run fan on low when we are away, if its night and CO2 level is below 2500
-    if  (Presence_Home.state==OFF || (vTimeOfDay.state.toString.contains("NIGHT") && Group_CO2_Max.state as Number < 2500) ){
-         logInfo("Notification", "Fan low, we run fan on low when we are away, if its night and CO2 level is below 2500")
+    if  (Presence_Home.state==OFF ){
+        logInfo("Notification", "Fan low, we run fan on low when we are away, if its night and CO2 level is below 2500")
         if (VillaventFan.state as Number !=1) { VillaventFan.sendCommand(1)}
     }
+    else {
+        // Turn fan on max when entering bathroom for 3minutes and its daytime and we are home
+        if (vTimeOfDay.state.toString.contains("NIGHT")==false ){
+            if (Group_CO2_Max.state as Number <= 800){
+                logInfo("Notification", "Fan low, we run fan on medium when we are home and CO2 level is  below 800ppm")
+                if (VillaventFan.state as Number !=1) { VillaventFan.sendCommand(1)}
+            }
+            else if (Group_CO2_Max.state as Number >= 1400){
+                logInfo("Notification", "Fan low, we run fan on max when we are home and CO2 level is above 1400ppm")
+                if (VillaventFan.state as Number !=3) { VillaventFan.sendCommand(3)}
+            }
 
-    // we run fan on medium when we are home and its night and CO2 level is above 2500 below 3000
-    if  (Presence_Home.state==ON && vTimeOfDay.state.toString.contains("NIGHT") && Group_CO2_Max.state as Number >= 2500 && Group_CO2_Max.state as Number < 3000 ){
-         logInfo("Notification", "Fan medium, we run fan on medium when we are home and its night and CO2 level is above 2500 below 3000")
-        if (VillaventFan.state as Number !=2) { VillaventFan.sendCommand(2)}
+        // Turn fan on max when entering bathroom for 3minutes and its daytime and we are home
+        if (Bathroom_Scene.state as Number > 0 ){
+            logInfo("Notification", "Fan Max, Turn fan on max when entering bathroom for 3minutes and its daytime and we are home")
+            if (VillaventFan.state as Number !=3) { VillaventFan.sendCommand(3)}
+            createTimer(now.plusSeconds(300))[|
+                if (VillaventFan.state as Number !=1) { VillaventFan.sendCommand(1)}
+            ]
+        }
+
+        // Turn fan on max when cooking for 30minutes and its daytime and we are home
+        if (Livingroom_Scene.state as Number ==7 ){
+            logInfo("Notification", "Fan Max, Turn fan on max when cooking for 30minutes and its daytime and we are home")
+            if (VillaventFan.state as Number !=3) { VillaventFan.sendCommand(3)}
+            createTimer(now.plusSeconds(3000))[|
+                if (VillaventFan.state as Number !=1) { VillaventFan.sendCommand(1)}
+            ]
+        }
+
+        }
+        else {
+            if (Group_CO2_Max.state as Number >= 2500){
+                logInfo("Notification", "Fan low, we run fan on max when we are home and CO2 level is above 2500ppm at night")
+                if (VillaventFan.state as Number !=3) { VillaventFan.sendCommand(3)}
+            }
+        }
     }
-    
-    // we run fan on max when we are home and its night and CO2 level is above 3000
-    if  (Presence_Home.state==ON && vTimeOfDay.state.toString.contains("NIGHT") && Group_CO2_Max.state as Number >= 3000  ){
-         logInfo("Notification", "Fan max, we run fan on max when we are home and its night and CO2 level is above 3000")
-        if (VillaventFan.state as Number !=3) { VillaventFan.sendCommand(3)}
-    }
-
-
-    // Turn fan on max when entering bathroom for 3minutes and its daytime and we are home
-    if ( (Presence_Home.state==ON && Bathroom_Scene.state as Number > 0  && vTimeOfDay.state.toString.contains("NIGHT")==false ){
-        logInfo("Notification", "Fan Max, Turn fan on max when entering bathroom for 3minutes and its daytime and we are home")
-        if (VillaventFan.state as Number !=3) { VillaventFan.sendCommand(3)}
-        createTimer(now.plusSeconds(300))[|
-            if (VillaventFan.state as Number !=1) { VillaventFan.sendCommand(1)}
-        ]
-    }
-
-    // Turn fan on max when cooking for 30minutes and its daytime and we are home
-    if ( (Presence_Home.state==ON && Livingroom_Scene.state as Number ==7  && vTimeOfDay.state.toString.contains("NIGHT")==false ){
-        logInfo("Notification", "Fan Max, Turn fan on max when cooking for 30minutes and its daytime and we are home")
-        if (VillaventFan.state as Number !=3) { VillaventFan.sendCommand(3)}
-        createTimer(now.plusSeconds(3000))[|
-            if (VillaventFan.state as Number !=1) { VillaventFan.sendCommand(1)}
-        ]
-    }
-
-    
-    // we run fan on medium when we are home and its day and CO2 level is above 1000 below 1500
-    if  (Presence_Home.state==ON &&  vTimeOfDay.state.toString.contains("NIGHT")==false  && Group_CO2_Max.state as Number >= 1000 && Group_CO2_Max.state as Number < 1500 ){
-         logInfo("Notification", "Fan medium, we run fan on medium when we are home and its day and CO2 level is above 1000 below 1500")
-        if (VillaventFan.state as Number !=2) { VillaventFan.sendCommand(2)}
-    }
-
-    // we run fan on max when we are home and its day and CO2 level is above 1500
-    if  (Presence_Home.state==ON &&  vTimeOfDay.state.toString.contains("NIGHT")==false  && Group_CO2_Max.state as Number >= 1500 ){
-         logInfo("Notification", "Fan max, we run fan on max when we are home and its day and CO2 level is above 1500")
-        if (VillaventFan.state as Number !=3) { VillaventFan.sendCommand(3)}
-    }
-
-
-    // we run fan on medium when we are home and its day and humidty level is above 70%
-    if  (Presence_Home.state==ON &&  vTimeOfDay.state.toString.contains("NIGHT")==false  && Group_Humidity_Max.state as Number >= 70  ){
-         logInfo("Notification", "Fan medium, we run fan on medium when we are home and its day and humidty level is above 70%")
-        if (VillaventFan.state as Number !=2) { VillaventFan.sendCommand(2)}
-    }
-
-    // we run fan on medium when we are home and its day and humidity level is below 40%
-    if  (Presence_Home.state==ON &&  vTimeOfDay.state.toString.contains("NIGHT")==false  && Group_Humidity_Min.state as Number <= 40 ){
-         logInfo("Notification", "Fan max, we run fan on medium when we are home and its day and humidity level is below 40%")
-        if (VillaventFan.state as Number !=2) { VillaventFan.sendCommand(2)}
-    }
-
-
 end
 
 ```
