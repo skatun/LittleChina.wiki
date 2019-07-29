@@ -46,6 +46,18 @@ What are safe levels of CO and CO2 in rooms?
 |5,000|Workplace exposure limit (as 8-hour TWA) in most jurisdictions|
 |>40,000 ppm|Exposure may lead to serious oxygen deprivation resulting in permanent brain damage, coma, even death|
 
+## Operation Levels
+|Description|Levels|
+|---|---|
+|Presence absent |1|
+|Humidity below 40% and day|2|
+|Humidity above 70% and day|2|
+|CO2 level below 800ppm|1|
+|CO2 level above 800ppm and below 1400ppm and day|2|
+|CO2 level above 1400ppm and day|3|
+|CO2 level above 1400ppm and below 2500ppm and night|2|
+|CO2 level above 2500ppm and night|3|
+
 ## Rule
 
 ``` Java
