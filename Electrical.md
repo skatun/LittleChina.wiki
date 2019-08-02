@@ -19,8 +19,8 @@ All fuses are 16A with except of the one going to the oven top, which are 25A, t
 
 |SikringsNummer|Beskrivelse|
 |---|---|
-|1|Router|
-|2|NC|
+|1|NC|
+|2|Router|
 |3|Oven Top|
 |4|STOVE NORD/Vegg ved spisbord|
 |5|STIKK TV og BAR|
@@ -35,7 +35,7 @@ All fuses are 16A with except of the one going to the oven top, which are 25A, t
 |14|STIKK KJØKKENDISK|
 |15|VK SOV1+SOV2+GANG|
 |16|VK BAD+STOVE+KJØKKEN|
-|17||
+|17|Outlet At Balcony|
 |18||
 |19|MIKRO|
 |20|12V Supply|
