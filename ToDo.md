@@ -10,6 +10,7 @@
 * Paint marks on wall
 * Install big painting above bed
 * Install speakers
+* Fix two down lights
 ## To Buy
 * Speakers
 * IKEA Roller curtains
@@ -32,10 +33,21 @@
 
 # Hallway
 ## ToDo
-* 
+* Solder led controller for under door
+* Paint main door in correct color
+* Filler of small dent at door swill
+* Change battery of tablet, get a picture frame arounfd tablet
+* Fix hallway lamp, maybe change to 230V
+* Power cable to last dmx controller
+* Remove wires from intercom
+* Install white wireframe above dmx controller
+* Program and install arduino switch
+* Install led controller for hallway hanger
+* Install electrical motor for clothes cabinet
+* Hook up powermeter to OpenHab
 
 ## To Buy
-* 
+* Led bulbs to hallway Lamp
 
 # Bathroom
 ## ToDo
