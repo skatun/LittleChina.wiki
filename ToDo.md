@@ -11,6 +11,7 @@
 * Install big painting above bed
 * Install speakers
 * Fix two down lights
+* Fix better door support main closet
 ## To Buy
 * Speakers
 * IKEA Roller curtains
@@ -51,7 +52,8 @@
 
 # Bathroom
 ## ToDo
-* 
+* Volvo List dirty clothes trays
+* Sokkellist
 
 ## To Buy
 * 
