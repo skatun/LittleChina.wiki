@@ -53,7 +53,7 @@
 # Bathroom
 ## ToDo
 * Volvo List dirty clothes trays
-* Sokkellist
+* ~~Sokkellist~~
 
 ## To Buy
 * 
