@@ -1,1 +1,1 @@
-[Husordens regler](/blob/master/Borettslaget/018%20-%20Husordensregler%20-%20Reviderte.doc)
+[Husordens regler](LittleChina/blob/master/Borettslaget/018%20-%20Husordensregler%20-%20Reviderte.doc)
