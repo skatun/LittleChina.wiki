@@ -17,28 +17,28 @@ The light switches are run with a 4 wire cable to the fusebox, which means in th
 ## Fuses
 All fuses are 16A with except of the one going to the oven top, which are 25A, the numbering of the fuses are as follows
 
-|SikringsNummer|Beskrivelse|
-|---|---|
-|1|NC|
-|2|Router|
-|3|Oven Top|
-|4|STOVE NORD/Vegg ved spisbord|
-|5|STIKK TV og BAR|
-|6|KJØLESKAP|
-|7|BALKONG|
-|8||
-|9|STIKK SOV2|
-|10|TØRKETROMMEL|
-|11|VASKEMASKIN|
-|12|STIKK BAD|
-|13|OPPVASKMASKIN|
-|14|STIKK KJØKKENDISK|
-|15|VK SOV1+SOV2+GANG|
-|16|VK BAD+STOVE+KJØKKEN|
-|17|Outlet At Balcony|
-|18||
-|19|MIKRO|
-|20|12V Supply|
+|SikringsNummer|Beskrivelse|Size|
+|---|---|---|
+|1|NC|-|
+|2|Get Box|16|
+|3|Oven Top|25|
+|4|STOVE NORD/Vegg ved spisbord|16|
+|5|STIKK TV og BAR|16|
+|6|KJØLESKAP|16|
+|7|BALKONG|16|
+|8||-|
+|9|STIKK SOV2|16|
+|10|TØRKETROMMEL|16|
+|11|VASKEMASKIN|16|
+|12|STIKK BAD|16|
+|13|OPPVASKMASKIN|16|
+|14|STIKK KJØKKENDISK|16|
+|15|VK SOV1+SOV2+GANG|16|
+|16|VK BAD+STOVE+KJØKKEN|16|
+|17|STIKK BALKONG|16|
+|18||-|
+|19|MIKRO|16|
+|20|12V Supply|16|
 
 
 ## Terminals
