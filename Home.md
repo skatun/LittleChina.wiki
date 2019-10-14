@@ -13,8 +13,9 @@ So the whole home is done around openhab and here are links to the wikis to do j
 * Media
 * Appliances
 * [Presence detection](Presence)
-* Time of day
+* [Time of day](TimeOfTheDay)
 * [AirBnB](AirBnb)
 * Miscellaneous
+* [Manuals](Manuals)
 
 
