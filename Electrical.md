@@ -17,7 +17,7 @@ The light switches are run with a 4 wire cable to the fusebox, which means in th
 ## Fuses
 All fuses are 16A with except of the one going to the oven top, which are 25A, the numbering of the fuses are as follows
 
-|SikringsNummer|Beskrivelse|Size|
+|SikringsNummer|Beskrivelse|Storrelse|
 |---|---|---|
 |1|NC|-|
 |2|Get Box|16|
@@ -44,3 +44,41 @@ All fuses are 16A with except of the one going to the oven top, which are 25A, t
 ## Terminals
 As mentioned before some wiring are brought from the user to directly to terminals before routed to the controlling device, the overview of the terminals are as follows:
 
+|TerminalNummer|Voltage|
+|---|---|
+|1||-|
+|2|||
+|3|||
+|4|||
+|5|||
+|6|||
+|7|||
+|8||-|
+|9|||
+|10|||
+|11|||
+|12|||
+|13|||
+|14|||
+|15|||
+|16|||
+
+## Relays
+|RelayNummer|GPIO|Terminal RPI|TErminal Fusebox
+|---|---|---|
+|1||-|
+|2|||
+|3|||
+|4|||
+|5|||
+|6|||
+|7|||
+|8||-|
+|9|||
+|10|||
+|11|||
+|12|||
+|13|||
+|14|||
+|15|||
+|16|||
