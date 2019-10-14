@@ -65,7 +65,7 @@ As mentioned before some wiring are brought from the user to directly to termina
 
 ## Relays
 |RelayNummer|GPIO|Terminal RPI|TErminal Fusebox
-|---|---|---|
+|---|---|---|---|
 |1||-|
 |2|||
 |3|||
