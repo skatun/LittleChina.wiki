@@ -17,5 +17,6 @@ So the whole home is done around openhab and here are links to the wikis to do j
 * [AirBnB](AirBnb)
 * Miscellaneous
 * [Manuals](Manuals)
+* [Openhab-Config](skatun/LittleChina/tree/master/Code/openHAB-conf)
 
 
