@@ -3,7 +3,7 @@ This is the updated wiki for our beloved home. Here we will gather all the links
 
 # The different systems
 So the whole home is done around openhab and here are links to the wikis to do just so
-
+* [Electrical wiring](Electrical)
 * [Lights](Lights)
 * [HVAC](HVAC)
 * Heating
