@@ -1,5 +1,5 @@
 # Electrical
-Everything is tried to run to the fusebox, this to avoid as much wireless equipment that requires battery change.
+Everything is tried to run to the fusebox, this to avoid as much wireless equipment that requires battery change. The electrical system is approved by Helland Elektro AS. The power in id 40 A and the meter is located in the hallway, the new fusebox is located behind the mirror and can be open by carefully pulling out the clothe cabinet in the hallway.
 
 ## Battery powered
 THe battery powered devices are MiFlora plant sensors, Netatmo additional Inddor module(Guest and Master Bedroom)
