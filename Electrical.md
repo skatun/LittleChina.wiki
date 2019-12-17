@@ -20,13 +20,13 @@ All fuses are 16A with except of the one going to the oven top, which are 25A, t
 |SikringsNummer|Beskrivelse|Storrelse|
 |---|---|---|
 |1|NC|-|
-|2|Get Box|16|
-|3|Oven Top|25|
-|4|STOVE NORD/Vegg ved spisbord|16|
-|5|STIKK TV og BAR|16|
+|2|INTERNETT & TV|16|
+|3|STEIKETOPP|25|
+|4|STIKK STOVE NORD & VEGG VED SPISEBORD|16|
+|5|STIKK STOVE VED TV & BAR|16|
 |6|KJØLESKAP|16|
-|7|BALKONG|16|
-|8||-|
+|7|STIKK BALKONG ENKEL|16|
+|8|VEGGLAMPER|-|
 |9|STIKK SOV2|16|
 |10|TØRKETROMMEL|16|
 |11|VASKEMASKIN|16|
@@ -35,8 +35,8 @@ All fuses are 16A with except of the one going to the oven top, which are 25A, t
 |14|STIKK KJØKKENDISK|16|
 |15|VK SOV1+SOV2+GANG|16|
 |16|VK BAD+STOVE+KJØKKEN|16|
-|17|STIKK BALKONG|16|
-|18||-|
+|17|STIKK BALKONG DOBBEL|16|
+|18|BATTERILADER|-|
 |19|MIKRO|16|
 |20|12V Supply|16|
 
