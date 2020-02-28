@@ -14,6 +14,21 @@ The heating cables are brought to terminals where its from there terminated to t
 ## Light Switches
 The light switches are run with a 4 wire cable to the fusebox, which means in theory triple switches can be used, however so far we have only used double switched, and hence 2 pairs have been used to wire them up. To avoid noice accidently triggering the switches external pulldown resistor pcb has been built. This has proven to work well.
 
+|Switch number|Room|GPIO|
+|---|---|---|
+|SW1A|Livingroom_Left_Contact|2|
+|SW2A|Livingroom_Right_Contact|18|
+|SW3A|MasterBedroom_Left_Contact||
+|SW4A|MasterBedroom_Right_Contact||
+|SW5A|Bathroom_Left_Contact|3|
+|SW6A|Bathroom_Right_Contact||
+|SW1B|GuestBedroom_Left_Contact|7|
+|SW2B|GuestBedroom_Right_Contact|8|
+|SW3B|Balcony_Left_Contact|24|
+|SW4B|Balcony_Right_Contact||
+|SW5B|Hallway_Left_Contact |7|
+|SW6B|Hallway_Right_Contact|8|
+
 ## Fuses
 All fuses are 16A with except of the one going to the oven top, which are 25A, the numbering of the fuses are as follows
 
