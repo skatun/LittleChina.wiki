@@ -1,5 +1,5 @@
 # Electrical
-Everything is tried to run to the fusebox, this to avoid as much wireless equipment that requires battery change. The electrical system is approved by [Helland Elektro AS](https://github.com/skatun/LittleChina/tree/master/Electrical/elektroBevis.pdf). The power in id 40 A and the meter is located in the hallway, the new fusebox is located behind the mirror and can be open by carefully pulling out the clothe cabinet in the hallway.
+Everything is tried to run to the fusebox, this to avoid as much wireless equipment that requires battery change. The electrical system is approved by [Helland Elektro AS](https://github.com/skatun/LittleChina/tree/master/Electrical/elektroBevis.pdf). The power in is 40 A and the meter is located in the hallway, the new fusebox is located behind the mirror and can be open by carefully pulling out the clothe cabinet in the hallway.
 
 ## Battery powered
 THe battery powered devices are MiFlora plant sensors, Netatmo additional Inddor module(Guest and Master Bedroom)
@@ -19,7 +19,7 @@ All fuses are 16A with except of the one going to the oven top, which are 25A, t
 
 |SikringsNummer|Beskrivelse|Storrelse|
 |---|---|---|
-|1|NC|-|
+|1|LADER|16|
 |2|INTERNETT & TV|16|
 |3|STEIKETOPP|25|
 |4|STIKK STOVE NORD & VEGG VED SPISEBORD|16|
@@ -55,16 +55,16 @@ As mentioned before some wiring are brought from the user to directly to termina
 |7|||
 |8||-|
 |9|||
-|10|||
-|11|||
-|12|||
+|10|Glass cabinet||
+|11|Wall washer||
+|12|Corner cabinet||
 |13|||
 |14|||
 |15|||
 |16|||
 
 ## Relays
-|RelayNummer|GPIO|Terminal RPI|TErminal Fusebox
+|RelayNummer|GPIO|Terminal RPI|Terminal Fusebox
 |---|---|---|---|
 |1||-|
 |2|||
@@ -82,3 +82,14 @@ As mentioned before some wiring are brought from the user to directly to termina
 |14|||
 |15|||
 |16|||
+
+
+## Phone
+|Commen name|Color|Function|
+|---|---|---|
+|TBM|Orange|Signal Phone|
+|TBA|Blue|Signal Phone|
+|ETB|Black|Phone Bell|
+|ERT|Green|Phone Bell|
+|-|Black|Door Opener|
+|-|Black|Door Opener|
