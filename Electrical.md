@@ -113,11 +113,13 @@ As mentioned before some wiring are brought from the user to directly to termina
 
 
 ## Phone
-|Commen name|Color|Function|
-|---|---|---|
-|TBM|Orange|Signal Phone|
-|TBA|Blue|Signal Phone|
-|ETB|Black|Phone Bell|
-|ERT|Green|Phone Bell|
-|-|Black|Door Opener|
-|-|Black|Door Opener|
+|Commen name|Color|Function|Terminal|
+|---|---|---|---|
+|TBM|Orange|Signal Phone|2|
+|TBA|Blue|Signal Phone|3|
+|ETB|Black|Phone Bell|4|
+|ERT|Green|Phone Bell|5|
+|-|Black|Door Opener|6|
+|-|Black|Door Opener|7|
+
+![Phone](https://photos.google.com/share/AF1QipPhgRzwyWFQL5BjoSdN4TkwY6QCQMpCrcULTc9BgKf6lNF_FlYZAd1OZLaezImC-g?key=czhZQ29LdXFqelg5R2pEdWhnM0pnZjV1c2pyT1Nn)
