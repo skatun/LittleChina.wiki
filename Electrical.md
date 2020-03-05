@@ -2,8 +2,21 @@
 Everything is tried to run to the fusebox, this to avoid as much wireless equipment that requires battery change. The electrical system is approved by [Helland Elektro AS](https://github.com/skatun/LittleChina/tree/master/Electrical/elektroBevis.pdf). The power in is 40 A and the meter is located in the hallway, the new fusebox is located behind the mirror and can be open by carefully pulling out the clothe cabinet in the hallway.
 
 ## Battery powered
-THe battery powered devices are MiFlora plant sensors, Netatmo additional Inddor module(Guest and Master Bedroom)
+The battery powered devices are MiFlora plant sensors, Netatmo additional Indoor module(Guest and Master Bedroom)
 
+## Power supply
+The power supply is an ATX power supply with 600W maximum output, the system idles around 180W. The ATX power supply is modified by conencting the Power On(green wire) to Ground(black wire), also we need to supply a small load to the 5V
+
+more info [here](https://www.electronics-tutorials.ws/blog/convert-atx-psu-to-bench-supply.html)
+
+|Color|Voltage|
+|---|---|
+|Black|0V|
+|Orange|3.3V|
+|Red|5V|
+|Yellow|12V|
+
+All the cables are terminated at terminal blocks for easy access to power.
 ## Lights
 The down lights are controlled by DMX and are described in detail here, the wall lights are 230V and controlled by relay, the hallway light, the aspirator light are 12V Led lights and the ledstrips are 12V except of the cloth hanger light ledstrip which is 5V. Ledstrips are programmed with Tasmota and integrated into Openhab by MQTT. If there is a power shortage the system can be run on 12 backup battery for quite some time.
 
@@ -12,7 +25,7 @@ The down lights are controlled by DMX and are described in detail here, the wall
 The heating cables are brought to terminals where its from there terminated to the relay board through fuses. 
 
 ## Light Switches
-The light switches are run with a 4 wire cable to the fusebox, which means in theory triple switches can be used, however so far we have only used double switched, and hence 2 pairs have been used to wire them up. To avoid noice accidently triggering the switches external pulldown resistor pcb has been built. This has proven to work well.
+The light switches are run with a 4 wire cable to the fuse-box, which means in theory triple switches can be used, however so far we have only used double switched, and hence 2 pairs have been used to wire them up. To avoid noise accidentally triggering the switches external pulldown resistor pcb has been built. This has proven to work well.
 
 |Switch number|Room|GPIO|
 |---|---|---|
