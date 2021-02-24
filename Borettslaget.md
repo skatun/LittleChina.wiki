@@ -1,16 +1,29 @@
+# Introduksjon
+Dette er meint som ein veileder for å svare på ofte stilte spørsmål som beboere har, det kan forekomme feil og det er til enkvar tid vedtaktene og husordensrelgene som er gjeldende. Det er viktig at alle bruke sunn fornuft og bidrar til fellesskapet og på den måten kan vi holde fellesutgiftene nede. 
 
 # Vannlekkasje
-Er det akutt vannlekkaje skal Re kontaktes umiddelbart for å minske 
+Er det akutt vannlekkaje skal Revolve? kontaktes umiddelbart for å minske omfanget av skaden, styret skal varsles om dette samtidig. Kommer vannlekkasjen frå vannrør skal hovedkranen i kjelleren stenges av beboer, beboer er da pliktig til å varsle **ALLE** berørte beboere om dette, dette er som regel alle etasjer i samme oppgang og nabo oppgang! 
+
+For mindre lekkasjer varsles styret og vi vil kontakte ansvarlig vedlikeholdselskap som da vil utbedre skaden.
+
+Er det manglende vedlikehold frå beboer som har ført til lekkasjen vil beboer dekke gjennom egenandel på forsikring, her er det viktig å huske på at alle gjlr jevnlig vedlikehold då kvar forsikringskade øker fellesutgiftene for alle !
 
 # Støy
+I henhold til husordenreglene skal støy minimeres og dette er hver enkelt beboers ansvar. Naboer skal varsles om særskilte tilfeller der støyen ikkje kan minimeres, husk at naboer er også beboere i andre oppganger enn din EGEN! Dersom ein nabo ikkje oprettholder støynivået er du som beboer som må snakke med din nabo om dette, dersom dette ikkje hjelper skal styret kontaktes på epost der du det skal fremkomme kven du er, adresse, kva beboer det er, kva type støy det er og når du tok kontakt med beboer for å prøve å løse problemet. Først når alt dette er oppfyllt kan styret hjelpe deg.
+
 
 
 # Vedlikehold
+Beboer er ansvarleg for alt vedlikehold på innsiden av sin egen leilighet. Mislighold av dette er grunn for utkastelse.
 
 # Opppussing
+Oppusing utenomn maler arbeider på innsiden av sin egen leilighet skal meldes fra om til styret.
 
 # Elbil lading
+Borettslaget har tilrettelagt at alle kan få lade elbilen sin, dette skjer via ein engong avgift og at ein betaler for strømmen ein bruker, Søknadskjema finnes her.
 
+#Parkering
+parkering er kun for lagets medlemmer og deres gjester, det er begrenset med parkeringsplasser så vis hensyn.
 
 # Avfalls håndtering
 
