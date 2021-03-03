@@ -32,6 +32,9 @@ Oppusing utenomn maler arbeider på innsiden av sin egen leilighet skal meldes f
 Borettslaget har tilrettelagt at alle kan få lade elbilen sin, dette skjer via ein engong avgift og at ein betaler for strømmen ein bruker, Søknadskjema finnes her.
 
 # Parkering
+Parkering på parkeringsplassene er kun tillatt for personbiler med gyldig parkeringstillatelse
+og skal bare skje på de anviste oppstillingsplassene.
+
 Parkering er kun for lagets medlemmer, registrerte leige brukere og deres gjester, det er begrenset med parkeringsplasser så vis hensyn. Bortauing av biler som ikkje tilhører laget er ihht legalpanterett i brl. § 5-20 på eiers bekosting. Biler som står feilparkert, f.eks på elbil ladeplass eller når det er varslet at kontainere utplassering, oppmerking etc vil også bli bortauet på beboers bekostning.
 
 # Renhold
