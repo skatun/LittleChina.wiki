@@ -12,9 +12,11 @@ Er det manglende vedlikehold frå beboer som har ført til lekkasjen vil beboer 
 Det er i alle hensikt at området skal være trygt for lagets beboere og dets gjester. Det er systemnøkler på dørene og disse gir adgang til inngangsdørene, kjellerene og vaskeriene. Det er smekklåser på alle ytterdører og det er viktig at disse respekteres, deaktivering av disse er forbudt og vil bli rapport til vestbo dersom disse blir tuklet med
 
 # Vaskeriene
-I kvar blokk er det eget vaskeri 
+I kvar blokk er det eget vaskeri. Dette er gratis for beboerne, og skal ikkje benyttes for næringsvirksomhet. Rydd opp etter dere! Det har hendt fleire ganger at kler er kommet på aveie, ta difor ein ekstra kikk på at du tar riktige kler med deg når du henter. 
 
-# 
+# Kontakte styret
+Styretelefonen besvares utenom arbeidstider, og styret setter pris på å bli henvendt på SMS eller epost.
+
 # Støy
 I henhold til husordenreglene skal støy minimeres og dette er hver enkelt beboers ansvar. Naboer skal varsles om særskilte tilfeller der støyen ikkje kan minimeres, husk at naboer er også beboere i andre oppganger enn din EGEN! Dersom ein nabo ikkje oprettholder støynivået er du som beboer som må snakke med din nabo om dette, dersom dette ikkje hjelper skal styret kontaktes på epost der du det skal fremkomme kven du er, adresse, kva beboer det er, kva type støy det er og når du tok kontakt med beboer for å prøve å løse problemet. Først når alt dette er oppfyllt kan styret hjelpe deg.
 
@@ -35,10 +37,10 @@ Parkering er kun for lagets medlemmer, registrerte leige brukere og deres gjeste
 
 
 # Avfalls håndtering
-
+https://docs.google.com/presentation/d/1PwgRiyEB33qZ3xe5OFuXLAeJcN3mepSHDuynv5oPB_s/edit#slide=id.p
 
 # Dyrehold
-
+Dyr som ferdes i oppgangen skal det søkes til styret om, søknadsskjema finner du her. I utgangspunktet er det tillatt med husdyr dersom det ikkje finnes ein god grunn slik som allergi.
 
 # Utleige
 I lagets vedtekter og lov om borettslag § 5-5 hvor det fremgår at andelseier (aksjeeier) med godkjenning fra styret kan overlate bruken av hele boligen til andre for et tidsrom av opp til 3 år dersom andelseieren selv eller en person nevnt i § 5-6 første ledd nr. 3, har bodd i boligen i minst ett av de siste to årene, dette betyr at folkeregistrert adresse er på leiligheten. Skjema for utleige finnes her.
