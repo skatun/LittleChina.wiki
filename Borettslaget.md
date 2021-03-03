@@ -34,7 +34,9 @@ Borettslaget har tilrettelagt at alle kan få lade elbilen sin, dette skjer via 
 # Parkering
 Parkering er kun for lagets medlemmer, registrerte leige brukere og deres gjester, det er begrenset med parkeringsplasser så vis hensyn. Bortauing av biler som ikkje tilhører laget er ihht legalpanterett i brl. § 5-20 på eiers bekosting. Biler som står feilparkert, f.eks på elbil ladeplass eller når det er varslet at kontainere utplassering, oppmerking etc vil også bli bortauet på beboers bekostning.
 
-
+# Renhold
+Trappevask og vask av fellesområder blir foretatt av renholdsselskap. Beboerne har ansvar for
+å vaske etterseg ved behov f.eks. ifm. oppussing eller når husdyr tilgriser. Vis skjønn. Ekstra vask fører til ekstra utgifter som blir belastet alle bebeoerne
 
 # Avfalls håndtering
 https://docs.google.com/presentation/d/1PwgRiyEB33qZ3xe5OFuXLAeJcN3mepSHDuynv5oPB_s/edit#slide=id.p
