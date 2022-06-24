@@ -1,9 +1,18 @@
+# Update
+gulv list bad
+lipper glass dører
+glass dør ikea skap
+3d print bracket
+skyvedør
+spot i xfiner
+
+
 # Master Bedroom
 ## ToDo
 * Check soldering of light strip
 * Install drawers
 * Fit window swill
-* Add trim around window
+~* Add trim around window~
 * Motion sensor in ceiling
 * Roller curtain
 * Glue/ Screw lid on night stand
@@ -16,26 +25,26 @@
 * Speakers
 * IKEA Roller curtains
 * IKEA Drawers
-* Plywood to hack drawers
+~* Plywood to hack drawers~
 
 # Guest Bedroom
 ## ToDo
 * Fix lip on sliding door
-* Install door handles
-* Sand down trim above sliding doors
+~* Install door handles~
+~* Sand down trim above sliding doors~
 * Support of shelf
 * Roller curtains
-* Program and wire last DMX module
+~* Program and wire last DMX module~
 
 ## To Buy
 * Lip on sliding doors
-* Door handles
+~* Door handles~
 * IKEA Roller curtains
 
 # Hallway
 ## ToDo
 * Solder led controller for under door
-* Paint main door in correct color
+~* Paint main door in correct color~
 * Filler of small dent at door swill
 * Change battery of tablet, get a picture frame arounfd tablet
 * Fix hallway lamp, maybe change to 230V
