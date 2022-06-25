@@ -1,11 +1,19 @@
 # Update
 gulv list bad
+
 lipper glass dører
+
 glass dør ikea skap
 3d print bracket
 skyvedør
 spot i xfiner
 
+# To bring
+Meterstokk
+Dynamo
+Limpistol
+Skuffe fronter
+Skuffe skinner
 
 # Master Bedroom
 ## ToDo
