@@ -14,6 +14,10 @@ Dynamo
 Limpistol
 Skuffe fronter
 Skuffe skinner
+Insert ikea
+Skrujern
+hullsag
+
 
 # Master Bedroom
 ## ToDo
