@@ -1,12 +1,7 @@
 # Update
-gulv list bad
 
-lipper glass dører
 
-glass dør ikea skap
-3d print bracket
-skyvedør
-spot i xfiner
+
 
 # To bring
 Meterstokk
@@ -21,10 +16,12 @@ hullsag
 
 # Master Bedroom
 ## ToDo
+* kutte 3cm av skuffer
+* Installere skuffe åpnere
 * Check soldering of light strip
 * Install drawers
-* Fit window swill
-~* Add trim around window~
+* ~Fit window swill~
+* ~Add trim around window~
 * Motion sensor in ceiling
 * Roller curtain
 * Glue/ Screw lid on night stand
@@ -37,32 +34,32 @@ hullsag
 * Speakers
 * IKEA Roller curtains
 * IKEA Drawers
-~* Plywood to hack drawers~
+
 
 # Guest Bedroom
 ## ToDo
 * Fix lip on sliding door
-~* Install door handles~
-~* Sand down trim above sliding doors~
-* Support of shelf
-* Roller curtains
-~* Program and wire last DMX module~
+* ~Install door handles~
+* ~Sand down trim above sliding doors~
+* ~Support of shelf~
+* ~Roller curtains~
+* ~Program and wire last DMX module~
 
 ## To Buy
 * Lip on sliding doors
-~* Door handles~
-* IKEA Roller curtains
+* ~Door handles~
+* ~IKEA Roller curtains~
 
 # Hallway
 ## ToDo
 * Solder led controller for under door
-~* Paint main door in correct color~
-* Filler of small dent at door swill
-* Change battery of tablet, get a picture frame arounfd tablet
+* ~Paint main door in correct color~
+* ~Filler of small dent at door swill~
+* Change battery of tablet, get a picture frame around tablet
 * Fix hallway lamp, maybe change to 230V
 * Power cable to last dmx controller
-* Remove wires from intercom
-* Install white wireframe above dmx controller
+* ~Remove wires from intercom~
+* ~Install white wireframe above dmx controller~
 * Program and install arduino switch
 * Install led controller for hallway hanger
 * Install electrical motor for clothes cabinet
@@ -74,14 +71,25 @@ hullsag
 # Bathroom
 ## ToDo
 * Volvo List dirty clothes trays
-* ~~Sokkellist~~
+* ~Sokkellist~
+* ~gulv list bad~
+* lipper glass dører vertikalt
+* glass dør ikea skap
+* 3d print bracket skyvedør
+* 3d print bracket shelf
+* spot i xfiner
+
 
 ## To Buy
 * 
 
 # Living Room
 ## ToDo
-* 
+* Fikse liten luke over ventilasjon
+* dørhåndtak hjørneskap
+* fronter endeskap
+* fikse 4 led lamper
+
 
 ## To Buy
 * 
