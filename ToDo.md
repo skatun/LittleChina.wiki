@@ -1,5 +1,13 @@
 # Update
+overskap 81cm
 
+balkong invendig 56
+balkong innvendig 76.5
+
+korg 50cm
+bredde 57cm
+
+syvedør 65cm
 
 
 
