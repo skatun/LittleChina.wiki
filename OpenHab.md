@@ -1,6 +1,6 @@
 So here I need to write down some information
 # Sitemaps
-##from remote:
+## from remote:
 https://home.myopenhab.org/basicui/app?sitemap=littlechina
 
 ## local:
