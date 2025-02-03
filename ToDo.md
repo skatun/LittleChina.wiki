@@ -13,7 +13,6 @@ syvedør 65cm
 
 # To bring
 Meterstokk
-Dynamo
 Limpistol
 Skuffe fronter
 Skuffe skinner
@@ -24,6 +23,7 @@ hullsag
 
 # Master Bedroom
 ## ToDo
+* Edgetrim 
 * kutte 3cm av skuffer
 * Installere skuffe åpnere
 * Check soldering of light strip
@@ -38,13 +38,14 @@ hullsag
 * Install speakers
 * Fix two down lights
 * Fix better door support main closet
+
 ## To Buy
-* Speakers
 * IKEA Roller curtains
-* IKEA Drawers
+* Edge trim/check if i have
 
 
 # Guest Bedroom
+
 ## ToDo
 * Fix lip on sliding door
 * ~Install door handles~
@@ -65,18 +66,21 @@ hullsag
 * ~Filler of small dent at door swill~
 * Change battery of tablet, get a picture frame around tablet
 * Fix hallway lamp, maybe change to 230V
-* Power cable to last dmx controller
+* 3D print holder for intercom headset
 * ~Remove wires from intercom~
 * ~Install white wireframe above dmx controller~
 * Program and install arduino switch
 * Install led controller for hallway hanger
 * Install electrical motor for clothes cabinet
-* Hook up powermeter to OpenHab
+* Light in closet
+* Trim around cabinet
 
 ## To Buy
-* Led bulbs to hallway Lamp
+* Magnetic switch
+* Power cables din 2.1mm
 
 # Bathroom
+
 ## ToDo
 * Volvo List dirty clothes trays
 * ~Sokkellist~
@@ -92,11 +96,14 @@ hullsag
 * 
 
 # Living Room
+
 ## ToDo
 * Fikse liten luke over ventilasjon
 * dørhåndtak hjørneskap
 * fronter endeskap
 * fikse 4 led lamper
+* Lys over benk
+* Polere benk
 
 
 ## To Buy
@@ -104,14 +111,15 @@ hullsag
 
 # Balcony
 ## ToDo
-* 
+* 3D printe avløp
+* 3D printe takrenne holder
 
 ## To Buy
 * 
 
 # Basement
 ## ToDo
-* 
+* Trim betwenn cabinets
 
 ## To Buy
 * 
