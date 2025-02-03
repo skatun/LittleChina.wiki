@@ -22,7 +22,17 @@ The down lights are controlled by DMX and are described in detail here, the wall
 
 
 ## Heating cables
-The heating cables are brought to terminals where its from there terminated to the relay board through fuses. 
+The heating cables are brought to terminals where its connected to two fuses. Terminal blocks for heating cable are 1-6, and 1-3 are connected to fuse 15 as well 4-6 to fuse 16
+
+
+|Terminal number|Name|Fuse|
+|---|---|---|
+|1|Hallway|15|
+|2|Master Bedroom|15|
+|3|Kitchen|15|
+|4|Livingroom|16|
+|5|Bathroom|16|
+|6|Guest bedroom|16|
 
 ## Light Switches
 The light switches are run with a 4 wire cable to the fuse-box, which means in theory triple switches can be used, however so far we have only used double switched, and hence 2 pairs have been used to wire them up. To avoid noise accidentally triggering the switches external pulldown resistor pcb has been built. This has proven to work well.
@@ -47,49 +57,49 @@ All fuses are 16A with except of the one going to the oven top, which are 25A, t
 
 |SikringsNummer|Beskrivelse|Storrelse|
 |---|---|---|
-|1|LADER|16|
-|2|INTERNETT & TV|16|
+|1|Ikkje i bruk|16|
+|2|TV BOKS(Intern stikkkontakt)|16|
 |3|STEIKETOPP|25|
 |4|STIKK STOVE NORD & VEGG VED SPISEBORD|16|
 |5|STIKK STOVE VED TV & BAR|16|
 |6|KJØLESKAP|16|
 |7|STIKK BALKONG ENKEL|16|
-|8|VEGGLAMPER|16|
-|9|STIKK SOV2|16|
-|10|TØRKETROMMEL|16|
-|11|VASKEMASKIN|16|
+|8|STIKK GJESTE SOVEROM|16|
+|9|TØRKETROMMEL|16|
+|10|VASKEMASKIN|16|
+|11|VEGGLAMPER |16|
 |12|STIKK BAD|16|
 |13|OPPVASKMASKIN|16|
 |14|STIKK KJØKKENDISK|16|
-|15|VK SOV1+SOV2+GANG|16|
-|16|VK BAD+STOVE+KJØKKEN|16|
+|15|VK MASTER SOVEROM+KJØKKEN+GANG|16|
+|16|VK BAD+STOVE+GJESTE SOVEROM|16|
 |17|STIKK BALKONG DOBBEL|16|
-|18|BATTERILADER|16|
+|18|VENTILASJON & VVB|16|
 |19|MIKRO|16|
-|20|12V Supply|16|
+|20|STRØMFORSYNING LAVVOLT|16| 
 
-
+STIKK MASTER SOVEROM
 ## Terminals
 As mentioned before some wiring are brought from the user to directly to terminals before routed to the controlling device, the overview of the terminals are as follows:
 
-|TerminalNummer|Voltage|
-|---|---|
-|1||-|
-|2|||
-|3|||
-|4|||
-|5|||
-|6|||
-|7|||
-|8||-|
+|TerminalNummer|Description|Voltage|
+|---|---|---|
+|1|Hallway|230V|
+|2|Master Bedroom|230V|
+|3|Kitchen|230V|
+|4|Livingroom|230V|
+|5|Bathroom|230V|
+|6|Guest bedroom|230V|
+|7|VEGGLAMPE VEST? TV||
+|8|Vegglamper Nord|230|
 |9|||
-|10|Glass cabinet||
+|10|OUTLET BALCONY||
 |11|Wall washer||
 |12|Corner cabinet||
-|13|||
+|13|VEGGLAMPE ØST? TV||
 |14|||
 |15|||
-|16|||
+|16|VEGGLAMPE SIKRINGSKAP||
 
 ## Relays
 |RelayNummer|GPIO|Terminal RPI|Terminal Fusebox
