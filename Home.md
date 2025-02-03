@@ -1,23 +1,36 @@
-# Welcome to the LittleChina wiki!
-This is the updated wiki for our beloved home. Here we will gather all the links and documents necessary to operate our home safely and easy..
+# **Welcome to the LittleChina Wiki!**  
+Welcome to the official wiki for our beloved home! This is where we gather all the essential links, documents, and information needed to keep our home running smoothly and efficiently.  
 
-# The different systems
-So the whole home is done around openhab and here are links to the wikis to do just so
+Our flat is a **3-room apartment** with a total area of **71 sqm**. Additionally, we have **two basement storage rooms**, one of which is a combination of two smaller storage spaces merged into a larger one.  
 
-* [Electrical wiring](Electrical)
-* [Lights](Lights)
-* [HVAC](HVAC)
-* Heating
-* [Environment](Environment)
-* Plants
-* Door
-* Media
-* Appliances
-* [Presence detection](Presence)
-* [Time of day](TimeOfTheDay)
-* [AirBnB](AirBnb)
-* Miscellaneous
-* [Manuals](Manuals)
-* [Openhab-Config](skatun/LittleChina/tree/master/Code/openHAB-conf)
+For photos, please see **[insert link or location]**.  
 
+---
 
+## **Home Systems Overview**  
+Originally, our home automation was built around **[openHAB](https://www.openhab.org/)**, but we have since streamlined it to primarily use **[eWeLink](https://ewelink.cc/)**. Below, you’ll find links to various systems and guides for managing them:  
+
+### **Smart Home & Electrical**  
+- [Electrical Wiring](Electrical)  
+- [Lights](Lights)  
+- [HVAC (Heating, Ventilation & Air Conditioning)](HVAC)  
+- Heating  
+- [Environment Monitoring](Environment)  
+- [Presence Detection](Presence)  
+- [Time of Day Automation](TimeOfTheDay)  
+
+### **Household & Appliances**  
+- Plants  
+- Door System  
+- Media Setup  
+- Appliances  
+
+### **Additional Information**  
+- [Airbnb Guide](AirBnb)  
+- [Manuals & Documentation](Manuals)  
+- [Miscellaneous](Miscellaneous)  
+- [OpenHAB Configuration](skatun/LittleChina/tree/master/Code/openHAB-conf)  
+
+---
+
+This wiki will continue to evolve as we add more details and improvements. If you have any updates or suggestions, feel free to contribute! 🚀
