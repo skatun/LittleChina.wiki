@@ -10,25 +10,55 @@ For photos, please see **[this Google Photos album](https://photos.app.goo.gl/8Y
 
 ---
 
-## **Home Systems Overview**  
+# **Home Construction & Systems Overview**  
+Our home has been carefully designed with soundproofing and thermal comfort in mind.  
+
+---
+
+## **Ownership & Modifications**  
+We purchased the apartment in **January 2013** and have made several improvements over the years.  
+
+### **Balcony Flooring**  
+- The **floor on the balcony** was installed without formal application to the housing community.  
+- However, the **heating cables and tiles** are laid on top of **Steni plates** and can be **easily removed if necessary**.  
+
+---
+
+## **Construction & Soundproofing**  
+- **Floors:** Leveled with a **20mm Rockwool soundproof panel**, followed by **22mm plates**, **Depron insulation**, and **radiant heating**, finished with **1-strip parquet flooring**.  
+- **Walls:** Built with **48x48mm studs**, filled with **50mm Rockwool**, and mounted with **silicone sound dampers** to reduce vibrations. The walls are finished with **12mm MDF sheets** for additional acoustic performance.  
+- **Ceiling:** Suspended using **sound brackets**, insulated with **50mm Rockwool**, where all **electrical wiring is routed**, and finished with **12mm sheetrock**.  
+
+---
+
+## **Smart Home & Automation**  
 Originally, our home automation was built around **[openHAB](https://www.openhab.org/)**, but we have since streamlined it to primarily use **[eWeLink](https://ewelink.cc/)**. Below, you’ll find links to various systems and guides for managing them:  
 
-### **Smart Home & Electrical**  
-- [Electrical Wiring](Electrical)  
-- [Lights](Lights)  
-- [HVAC (Heating, Ventilation & Air Conditioning)](HVAC)  
-- Heating  
-- [Environment Monitoring](Environment)  
 - [Presence Detection](Presence)  
 - [Time of Day Automation](TimeOfTheDay)  
+- [Environment Monitoring](Environment)  
 
-### **Household & Appliances**  
+---
+
+## **Technical Installations**  
+This section covers essential electrical and mechanical systems in the house.  
+
+- [Electrical Wiring](Electrical)  
+- [Lighting](Lights)  
+- [HVAC (Heating, Ventilation & Air Conditioning)](HVAC)  
+- [Heating](Heating)  
+
+---
+
+## **Household & Appliances**  
 - Plants  
 - Door System  
 - Media Setup  
 - Appliances  
 
-### **Additional Information**  
+---
+
+## **Additional Information**  
 - [Airbnb Guide](AirBnb)  
 - [Manuals & Documentation](Manuals)  
 - [Miscellaneous](Miscellaneous)  
@@ -36,4 +66,4 @@ Originally, our home automation was built around **[openHAB](https://www.openhab
 
 ---
 
-This wiki will continue to evolve as we add more details and improvements. If you have any updates or suggestions, feel free to contribute! 🚀
+This wiki will continue to evolve as we add more details and improvements. If you have any updates or suggestions, feel free to contribute! 🚀  
