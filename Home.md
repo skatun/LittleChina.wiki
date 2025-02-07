@@ -3,7 +3,10 @@ Welcome to the official wiki for our beloved home! This is where we gather all t
 
 Our flat is a **3-room apartment** with a total area of **71 sqm**. Additionally, we have **two basement storage rooms**, one of which is a combination of two smaller storage spaces merged into a larger one.  
 
-For photos, please see **[https://photos.app.goo.gl/8YRttky7VV6N1w7t9]**.  
+See this [PDF for layout](https://github.com/skatun/LittleChina/blob/master/Layout/APARTMENT%20INTERIOR%20DESIGN_Kristofer%20Jansonsvei%2035.pdf).  
+
+For photos, please see **[this Google Photos album](https://photos.app.goo.gl/8YRttky7VV6N1w7t9)**.  
+
 
 ---
 
