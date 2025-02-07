@@ -3,7 +3,7 @@ Welcome to the official wiki for our beloved home! This is where we gather all t
 
 Our flat is a **3-room apartment** with a total area of **71 sqm**. Additionally, we have **two basement storage rooms**, one of which is a combination of two smaller storage spaces merged into a larger one.  
 
-For photos, please see **[insert link or location]**.  
+For photos, please see **[https://photos.app.goo.gl/8YRttky7VV6N1w7t9]**.  
 
 ---
 
