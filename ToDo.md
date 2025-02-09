@@ -1,12 +1,17 @@
-# Darek
+
+
+# **Renovation Schedule**  
 https://www.ifi.no/slik-gjor-du-panelplater-effektivt-om-til-slett-vegg
 
-day 1 Sparkle
-day 2 sand wood, prepare windows
-day 3 Glue Tapet
-day 4 Silicone, mask, paint trim
-day 5 First layer of paint
-day 6 Finish paint
+| Day  | Date           | Task                              |
+|------|--------------|----------------------------------|
+| 0    | March 16th   | Arrival                          |
+| 1    | March 17th   | Sparkle (fill gaps & holes)      |
+| 2    | March 18th   | Sand wood, prepare windows       |
+| 3    | March 19th   | Glue tapet (wallpaper)           |
+| 4    | March 20th   | Apply silicone, mask, paint trim |
+| 5    | March 21st   | First layer of paint             |
+| 6    | March 22nd   | Finish painting                  |
 
 # Update
 overskap 81cm
