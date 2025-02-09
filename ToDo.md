@@ -1,3 +1,13 @@
+# Darek
+https://www.ifi.no/slik-gjor-du-panelplater-effektivt-om-til-slett-vegg
+
+day 1 Sparkle
+day 2 sand wood, prepare windows
+day 3 Glue Tapet
+day 4 Silicone, mask, paint trim
+day 5 First layer of paint
+day 6 Finish paint
+
 # Update
 overskap 81cm
 
