@@ -1,7 +1,7 @@
 # **Welcome to the LittleChina Wiki!**  
 Welcome to the official wiki for our beloved home! This is where we gather all the essential links, documents, and information needed to keep our home running smoothly and efficiently.  
 
-![Image](https://raw.githubusercontent.com/skatun/LittleChina/master/Pics/2016/IMG_20160517_091932.jpg)  
+![Image](https://raw.githubusercontent.com/skatun/LittleChina/master/Pics/2016/IMG_20160517_092123.jpg)  
 
 Our flat is a **3-room apartment** with a total area of **71 sqm**. Additionally, we have **two basement storage rooms**, one of which is a combination of two smaller storage spaces merged into a larger one.  
 
