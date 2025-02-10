@@ -7,7 +7,7 @@ Our flat is a **3-room apartment** with a total area of **71 sqm**. Additionally
 
 See this [PDF for layout](https://github.com/skatun/LittleChina/blob/master/Layout/APARTMENT%20INTERIOR%20DESIGN_Kristofer%20Jansonsvei%2035.pdf).  
 
-For photos, please see **[this Google Photos album](https://photos.app.goo.gl/8YRttky7VV6N1w7t9)**.  
+For photos, please see **[this Google Photos album](https://photos.app.goo.gl/8YRttky7VV6N1w7t9)**, for all photos or head over to [Timeline](TimeLine) to see the progress with a few photos from year to year  
 
 
 ---
