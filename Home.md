@@ -16,11 +16,19 @@ Our home has been carefully designed with soundproofing and thermal comfort in m
 ---
 
 ## **Ownership & Modifications**  
-We purchased the apartment in **January 2013** and have made several improvements over the years.  
+We purchased the apartment in **January 2013** and have made several improvements over the years. See [Timeline] for more detailed information of the renovation proscess.  
 
-### **Balcony Flooring**  
+### **Warnings**  
 - The **floor on the balcony** was installed without formal application to the housing community.  
-- However, the **heating cables and tiles** are laid on top of **Steni plates** and can be **easily removed if necessary**.  
+- However, the **heating cables and tiles** are laid on top of **Steni plates** and can be **easily removed if necessary**.
+- The door bell has been moved and hooked up to the smart home system without formal application.
+- Leigland Bygg AS approved the removal of the non structural internal walls
+- Dankertsen Byggservice var konsulent for lyddemping
+- Kjell Sunde utførte alt VVS arbeid
+- Helland Elektro utførte det elektriske arbeidet
+- I Bjørø KObber & Blikk AS utførte ventilasjonsarbeidet
+- MK Products AS utførte smart hjem integrasjonen med Openhab(Er fjernet nå, men enkelt å sette opp att for ny eigar)
+  
 
 ---
 
