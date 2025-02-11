@@ -1,99 +1,85 @@
 # **Welcome to the LittleChina Wiki!**  
-Welcome to the official wiki for our beloved home! This is where we gather all essential links, documents, and information to keep our home running smoothly and efficiently.  
+Welcome to the official wiki for our beloved home! This is where we gather all the essential links, documents, and information needed to keep our home running smoothly and efficiently.  
 
-![LittleChina](https://raw.githubusercontent.com/skatun/LittleChina/master/Pics/2016/IMG_20160517_092123.jpg)  
+![Image](https://raw.githubusercontent.com/skatun/LittleChina/master/Pics/2016/IMG_20160517_092123.jpg)  
 
-Our flat is a **3-room apartment** with a total area of **71 sqm**. We also have **two basement storage rooms**, one of which is a combination of two smaller units merged into a larger space.  
+🏡 **Apartment Details**  
+Our flat is a **3-room apartment** with a total area of **71 sqm**. Additionally, we have **two basement storage rooms**, one of which is a combination of two smaller storage spaces merged into a larger one.  
+📑 See this [PDF for layout](https://github.com/skatun/LittleChina/blob/master/Layout/APARTMENT%20INTERIOR%20DESIGN_Kristofer%20Jansonsvei%2035.pdf).  
+🖼️ For photos, please see **[this Google Photos album](https://photos.app.goo.gl/8YRttky7VV6N1w7t9)** for all photos, or head over to [Timeline](TimeLine) to see the progress with a few photos from year to year.  
+📋 There are still a few things to do in the flat; the list is never-ending, but head over [here](ToDo) to check it out.  
 
-🔹 **[Apartment Layout (PDF)](https://github.com/skatun/LittleChina/blob/master/Layout/APARTMENT%20INTERIOR%20DESIGN_Kristofer%20Jansonsvei%2035.pdf)**  
-📸 **[Photo Album](https://photos.app.goo.gl/8YRttky7VV6N1w7t9)** – Browse all photos or check the [Timeline](TimeLine) for year-by-year progress.  
-🛠️ **[To-Do List](ToDo)** – A never-ending list of improvements!  
-
----
+---  
 
 # **Home Construction & Systems Overview**  
-Our home has been carefully designed for **soundproofing** and **thermal comfort** while maintaining a modern and efficient layout.  
+Our home has been carefully designed with soundproofing and thermal comfort in mind.  
+
+---  
 
 ## **Ownership & Modifications**  
-We purchased the apartment in **January 2013** and have made several improvements over the years. See the [Timeline](TimeLine) for a detailed renovation history.  
+We purchased the apartment in **January 2013** and have made several improvements over the years. See [Timeline](TimeLine) for more detailed information about the renovation process.  
 
-### **Warnings & Notes**  
-- The **balcony floor** was installed without formal approval from the housing association.  
-- The **heating cables and tiles** on the balcony are laid on top of **Steni plates** and can be **easily removed if needed**.  
-- The **doorbell** has been relocated and integrated into the smart home system without formal approval.  
+### **⚠️ Warnings**  
+- The **floor on the balcony** was installed without formal application to the housing community.  
+- However, the **heating cables and tiles** are laid on top of **Steni plates** and can be **easily removed if necessary**.  
+- The doorbell has been moved and hooked up to the smart home system without formal application.  
 
-### **Renovation & Contractors**  
-- **Structural Changes**: Leigland Bygg AS approved the removal of non-structural internal walls.  
-- **Soundproofing**: Consulted by Dankertsen Byggservice.  
-- **Plumbing (VVS)**: Work performed by Kjell Sunde.  
-- **Electrical**: Installed by Helland Elektro.  
-- **Ventilation**: Handled by I. Bjørø Kobber & Blikk AS.  
-- **Smart Home Integration**: MK Products AS installed OpenHAB (currently removed but easy to reinstate for a new owner).  
+### **Contractors**
+- Leigland Bygg AS approved the removal of the non-structural internal walls.  
+- Dankertsen Byggservice was the consultant for soundproofing.  
+- 🛠️ Kjell Sunde carried out all VVS (plumbing) work.  
+- ⚡ Helland Elektro carried out the electrical work.  
+- 🌬️ I Bjørø Kobber & Blikk AS handled the ventilation work.  
+- 🏡 MK Products AS performed the smart home integration with OpenHAB (now removed but easy to set up again for a new owner).  
 
----
+📜 For detailed housing rules, see [housing Rules](Borettslaget).  
 
-## **Construction & Soundproofing**  
-Our flat has been designed with **sound insulation and thermal efficiency** in mind:  
+---  
 
-- **Floors**:  
-  - **20mm Rockwool soundproofing panel**  
-  - **22mm subfloor plates**  
-  - **Depron insulation** + **radiant heating**  
-  - **1-strip parquet flooring** (Tiles in kitchen, hallway, and bathroom)  
-- **Walls**:  
-  - **48x48mm studs** with **50mm Glava insulation**  
-  - Mounted with **silicone sound dampers** to reduce vibrations  
-  - Finished with **12mm MDF sheets** for added acoustic performance  
-  - The **south-facing outer wall** has an additional **150mm insulation** (original insulation unknown)  
-- **Ceiling**:  
-  - **Suspended with sound brackets**  
-  - **50mm Glava insulation**  
-  - **Electrical wiring routed through ceiling**  
-  - **12mm sheetrock finish**  
-- **Internal Walls**:  
-  - **70x48mm offset studs** for improved soundproofing  
-  - **Rockwool insulation**  
+## **🏗️ Construction & Soundproofing**  
+- **Floors:** Leveled with a **20mm Rockwool soundproof panel**, followed by **22mm plates**, **Depron insulation**, and **radiant heating**, finished with **1-strip parquet flooring**. Tiles in the kitchen, hallway, and bathroom.  
+- **Walls:** Built with **48x48mm studs**, filled with **50mm Glava**, and mounted with **silicone sound dampers** to reduce vibrations. The walls are finished with **12mm MDF sheets** for additional acoustic performance. The outer wall towards the south has 150mm added insulation; it's unclear how much insulation was originally in the walls.  
+- **Ceiling:** Suspended using **sound brackets**, insulated with **50mm Glava**, where all **electrical wiring is routed**, and finished with **12mm sheetrock**.  
+- **Internal wall:** Constructed with **70mm x 48mm studs**, offset to improve sound damping, insulated with Rockwool.  
 
----
+---  
 
-## **Technical Installations**  
-We’ve designed our installations to meet or exceed **TEK17 standards** wherever possible.  
+## **⚙️ Technical Installations**  
+This section covers essential electrical and mechanical systems in the house. Efforts have been made to meet or exceed **TEK17** standards wherever possible.  
 
-- ⚡ **[Electrical System](Electrical)**  
-- 💡 **[Lighting Setup](Lights)**  
-- 🌬️ **[Heating, Ventilation & Air Conditioning (HVAC)](HVAC)**  
-- 🔥 **[Heating System](Heating)**  
+- 🔌 [Electrical Wiring](Electrical)  
+- 💡 [Lighting](Lights)  
+- 🌡️ [HVAC (Heating, Ventilation & Air Conditioning)](HVAC)  
+- 🔥 [Heating](Heating)  
+- 🎥 [Media & Network Outlets](Media)  
 
----
+---  
 
-## **Smart Home & Automation**  
-Originally, our smart home system was based on **[openHAB](https://www.openhab.org/)**, but we have since simplified it using **[eWeLink](https://ewelink.cc/)**. If you wish to switch back to openHAB, you can find the full setup below:  
+## **🏠 Smart Home & Automation**  
+Originally, our home automation was built around **[openHAB](https://www.openhab.org/)**, but we have since streamlined it to primarily use **[eWeLink](https://ewelink.cc/)**. The smart home system is based on **Zigbee**, making it compatible with hubs like **[Philips Hue](https://www.philips-hue.com/)**, **[Futurehome](https://futurehome.no/)**, and **[SmartThings](https://www.smartthings.com/)**. Below, you’ll find links to various systems and guides for managing them in case you want to switch back to OpenHAB:  
 
-- 📍 **[Presence Detection](Presence)**  
-- ⏰ **[Time of Day Automation](TimeOfTheDay)**  
-- 🌡️ **[Environment Monitoring](Environment)**  
-- 🔧 **[openHAB Configuration](skatun/LittleChina/tree/master/Code/openHAB-conf)**  
+- 🚶‍♂️ [Presence Detection](Presence)  
+- 🌅 [Time of Day Automation](TimeOfTheDay)  
+- 🌿 [Environment Monitoring](Environment)  
+🖥️ Complete code for OpenHAB is:  
+- [OpenHAB Configuration](skatun/LittleChina/tree/master/Code/openHAB-conf)  
 
----
+---  
 
-## **Household & Appliances**  
-This section contains practical information about home essentials:  
+## **🔧 Household & Appliances**  
+- 🌱 Plants  
+- 🚪 Door System  
+- 📺 Media Setup  
+- 🍽️ Appliances  
 
-- 🌱 **[Plants & Indoor Gardening](Plants)**  
-- 🚪 **[Door System](DoorSystem)**  
-- 🎥 **[Media & Entertainment Setup](MediaSetup)**  
-- 🍽️ **[Kitchen & Household Appliances](Appliances)**  
+---  
 
----
+## **📜 Additional Information**  
+- 🏠 [Airbnb Guide](AirBnb)  
+- 📖 [Manuals & Documentation](Manuals)  
+- 🛠️ [Miscellaneous](Miscellaneous)  
+- 💳 [Receipts & Purchases](https://drive.google.com/drive/folders/YOUR-GOOGLE-DRIVE-LINK-HERE)  
 
-## **Additional Resources**  
-- 🏡 **[Airbnb Guide](AirBnb)**  
-- 📖 **[Manuals & Documentation](Manuals)**  
-- 📌 **[Miscellaneous Notes](Miscellaneous)**  
+---  
 
----
-
-### **Contribute & Stay Updated**  
 This wiki will continue to evolve as we add more details and improvements. If you have any updates or suggestions, feel free to contribute! 🚀  
-
----
