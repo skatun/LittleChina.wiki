@@ -1,10 +1,6 @@
 # Manuals Directory Structure
 
-## Root Directory
-- [netatmo_connected_weather_station_faq.pdf](https://github.com/skatun/LittleChina/blob/master/Manuals/netatmo_connected_weather_station_faq.pdf)
-- [xiami_vacuumcleaner.pdf](https://github.com/skatun/LittleChina/blob/master/Manuals/xiami_vacuumcleaner.pdf)
-
-## BathRoom
+## Bathroom
 - [dryer.pdf](https://github.com/skatun/LittleChina/blob/master/Manuals/BathRoom/dryer.pdf)
 - [dryer2.pdf](https://github.com/skatun/LittleChina/blob/master/Manuals/BathRoom/dryer2.pdf)
 - [td25.pdf](https://github.com/skatun/LittleChina/blob/master/Manuals/BathRoom/td25.pdf)
