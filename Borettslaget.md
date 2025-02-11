@@ -1,5 +1,9 @@
 # Introduksjon
-Dette er meint som ein veileder for å svare på ofte stilte spørsmål som beboere har, det kan forekomme feil og det er til enkvar tid vedtaktene og husordensrelgene som er gjeldende. Det er viktig at alle bruke sunn fornuft og bidrar til fellesskapet og på den måten kan vi holde fellesutgiftene nede. 
+Dette er meint som ein veileder for å svare på ofte stilte spørsmål som beboere har, det kan forekomme feil og det er til enkvar tid vedtaktene og husordensrelgene som er gjeldende. Det er viktig at alle bruke sunn fornuft og bidrar til fellesskapet og på den måten kan vi holde fellesutgiftene nede.
+
+Dei siste oppdaterte husrgelene finner ein alltid på Min Side hos vestbo, her er ein litt eldre versjon
+
+[Husordens regler](LittleChina/blob/master/Borettslaget/018%20-%20Husordensregler%20-%20Reviderte.doc) 
 
 # Vannlekkasje
 Er det akutt vannlekkaje skal If  kontaktes umiddelbart for å minske omfanget av skaden, styret skal varsles om dette samtidig. Kommer vannlekkasjen frå vannrør skal hovedkranen i kjelleren stenges av beboer, beboer er da pliktig til å varsle **ALLE** berørte beboere om dette, dette er som regel alle etasjer i samme oppgang og nabo oppgang! 
