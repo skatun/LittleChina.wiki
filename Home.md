@@ -9,7 +9,7 @@ See this [PDF for layout](https://github.com/skatun/LittleChina/blob/master/Layo
 
 For photos, please see **[this Google Photos album](https://photos.app.goo.gl/8YRttky7VV6N1w7t9)**, for all photos or head over to [Timeline](TimeLine) to see the progress with a few photos from year to year  
 
-
+There are still a few things todo in the flat, the list is a never ending, but head over [here](ToDo) to check it out
 ---
 
 # **Home Construction & Systems Overview**  
@@ -53,11 +53,13 @@ This section covers essential electrical and mechanical systems in the house. It
 
 ---
 ## **Smart Home & Automation**  
-Originally, our home automation was built around **[openHAB](https://www.openhab.org/)**, but we have since streamlined it to primarily use **[eWeLink](https://ewelink.cc/)**. Below, you’ll find links to various systems and guides for managing them:  
+Originally, our home automation was built around **[openHAB](https://www.openhab.org/)**, but we have since streamlined it to primarily use **[eWeLink](https://ewelink.cc/)**. Below, you’ll find links to various systems and guides for managing them in case you want to swap back to openhab:  
 
 - [Presence Detection](Presence)  
 - [Time of Day Automation](TimeOfTheDay)  
 - [Environment Monitoring](Environment)  
+Complete code for openhab is:
+- [OpenHAB Configuration](skatun/LittleChina/tree/master/Code/openHAB-conf)  
 
 
 
@@ -75,7 +77,7 @@ Originally, our home automation was built around **[openHAB](https://www.openhab
 - [Airbnb Guide](AirBnb)  
 - [Manuals & Documentation](Manuals)  
 - [Miscellaneous](Miscellaneous)  
-- [OpenHAB Configuration](skatun/LittleChina/tree/master/Code/openHAB-conf)  
+
 
 ---
 
