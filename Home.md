@@ -22,7 +22,15 @@ We purchased the apartment in **January 2013** and have made several improvement
 ### **⚠️ Warnings**  
 - The **floor on the balcony** was installed without formal application to the housing community.  
 - However, the **heating cables and tiles** are laid on top of **Steni plates** and can be **easily removed if necessary**.  
-- The doorbell has been moved and hooked up to the smart home system without formal application.  
+- The doorbell has been moved and hooked up to the smart home system without formal application. 
+- The drain pipe has been moved slightly, this allow us to put a bench straight to the wall
+- For rainy days or windful/chilly evenings you can cover the balcony, however this is against the new housing rules
+- After the drain pipes has been renewed we have not had any issuses with flushing, the steel main pipe can be accsessed in wall behind the corner cabinet in the master bedroom.
+- The bar is based on arduino with custom code. This has been working flawless.
+- The ventilation is a bit noisy in the master bedroom, due to narrow channels.
+- The ventilation extract the air from the kitchen through a bypass channel, but air out is the same, i.e. this should be cleaned more often.
+- Speakers/amplfier in bathroom should be exchanged for better sound quality
+- There are several cables/empty pipes not in use for future extension 
 
 ### **Contractors**
 - Leigland Bygg AS approved the removal of the non-structural internal walls.  
