@@ -35,12 +35,23 @@ We purchased the apartment in **January 2013** and have made several improvement
 ---
 
 ## **Construction & Soundproofing**  
-- **Floors:** Leveled with a **20mm Rockwool soundproof panel**, followed by **22mm plates**, **Depron insulation**, and **radiant heating**, finished with **1-strip parquet flooring**.  
-- **Walls:** Built with **48x48mm studs**, filled with **50mm Rockwool**, and mounted with **silicone sound dampers** to reduce vibrations. The walls are finished with **12mm MDF sheets** for additional acoustic performance.  
-- **Ceiling:** Suspended using **sound brackets**, insulated with **50mm Rockwool**, where all **electrical wiring is routed**, and finished with **12mm sheetrock**.  
+- **Floors:** Leveled with a **20mm Rockwool soundproof panel**, followed by **22mm plates**, **Depron insulation**, and **radiant heating**, finished with **1-strip parquet flooring**. Tiles in kitchen, hallway and bathroom 
+- **Walls:** Built with **48x48mm studs**, filled with **50mm Glava**, and mounted with **silicone sound dampers** to reduce vibrations. The walls are finished with **12mm MDF sheets** for additional acoustic performance.  Outer wall towards south has 150mm added insulation, its unclear how much insulation that are originally in the walls.
+- **Ceiling:** Suspended using **sound brackets**, insulated with **50mm Glava**, where all **electrical wiring is routed**, and finished with **12mm sheetrock**.  
+- **Internal wall:** Is constructed with 70mm*48mm studs, offset to improve sound damping, insulated with rockwool
 
 ---
 
+
+## **Technical Installations**  
+This section covers essential electrical and mechanical systems in the house. Its been tried to adapt it to TEK17 or better as far as possible.
+
+- [Electrical Wiring](Electrical)  
+- [Lighting](Lights)  
+- [HVAC (Heating, Ventilation & Air Conditioning)](HVAC)  
+- [Heating](Heating)  
+
+---
 ## **Smart Home & Automation**  
 Originally, our home automation was built around **[openHAB](https://www.openhab.org/)**, but we have since streamlined it to primarily use **[eWeLink](https://ewelink.cc/)**. Below, you’ll find links to various systems and guides for managing them:  
 
@@ -48,15 +59,7 @@ Originally, our home automation was built around **[openHAB](https://www.openhab
 - [Time of Day Automation](TimeOfTheDay)  
 - [Environment Monitoring](Environment)  
 
----
 
-## **Technical Installations**  
-This section covers essential electrical and mechanical systems in the house.  
-
-- [Electrical Wiring](Electrical)  
-- [Lighting](Lights)  
-- [HVAC (Heating, Ventilation & Air Conditioning)](HVAC)  
-- [Heating](Heating)  
 
 ---
 
