@@ -22,7 +22,7 @@ We purchased the apartment in **January 2013** and have made several improvement
 
 
 ### **Contractors**
-- Leigland Bygg AS approved the removal of the non-structural internal walls.  
+- Leigland Bygg AS approved the removal of the non-structural internal walls, and approved by Vestbo(see email from Sissel Urdal 2 January 2013)  
 - Dankertsen Byggservice was the consultant for soundproofing.  
 - 🛠️ Kjell Sunde carried out all VVS (plumbing) work.  
 - ⚡ Helland Elektro carried out the electrical work.  
