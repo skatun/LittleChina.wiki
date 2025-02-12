@@ -79,8 +79,7 @@ Originally, our home automation was built around **[openHAB](https://www.openhab
 
 ---  
 ### **⚠️ Warnings**  
-- The **floor on the balcony** was installed without formal application to the housing community.  
-- However, the **heating cables and tiles** are laid on top of **Steni plates** and can be **easily removed if necessary**.  
+- The **floor on the balcony** was installed without formal application to the housing community. However, the **heating cables and tiles** are laid on top of **Steni plates** and can be **easily removed if necessary**.  
 - The doorbell has been moved and hooked up to the smart home system without formal application. 
 - The drain pipe has been moved slightly, this allow us to put a bench straight to the wall
 - For rainy days or windful/chilly evenings you can cover the balcony, however this is against the new housing rules
