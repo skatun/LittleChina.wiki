@@ -74,7 +74,7 @@ Originally, our home automation was built around **[openHAB](https://www.openhab
 ## **📜 Additional Information**  
 - 🏠 [Airbnb Guide](AirBnb)  
 - 📖 [Manuals & Documentation](Manuals)  
-- 🛠️ [Miscellaneous](Miscellaneous)  
+- 🛠️ [Registered Information](Vestbo)  
 - 💳 [Receipts & Purchases](https://drive.google.com/drive/folders/YOUR-GOOGLE-DRIVE-LINK-HERE)  
 
 ---  
