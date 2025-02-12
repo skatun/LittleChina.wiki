@@ -19,18 +19,7 @@ Our home has been carefully designed with soundproofing and thermal comfort in m
 ## **Ownership & Modifications**  
 We purchased the apartment in **January 2013** and have made several improvements over the years. See [Timeline](TimeLine) for more detailed information about the renovation process.  
 
-### **⚠️ Warnings**  
-- The **floor on the balcony** was installed without formal application to the housing community.  
-- However, the **heating cables and tiles** are laid on top of **Steni plates** and can be **easily removed if necessary**.  
-- The doorbell has been moved and hooked up to the smart home system without formal application. 
-- The drain pipe has been moved slightly, this allow us to put a bench straight to the wall
-- For rainy days or windful/chilly evenings you can cover the balcony, however this is against the new housing rules
-- After the drain pipes has been renewed we have not had any issuses with flushing, the steel main pipe can be accsessed in wall behind the corner cabinet in the master bedroom.
-- The bar is based on arduino with custom code. This has been working flawless.
-- The ventilation is a bit noisy in the master bedroom, due to narrow channels.
-- The ventilation extract the air from the kitchen through a bypass channel, but air out is the same, i.e. this should be cleaned more often.
-- Speakers/amplfier in bathroom should be exchanged for better sound quality
-- There are several cables/empty pipes not in use for future extension 
+
 
 ### **Contractors**
 - Leigland Bygg AS approved the removal of the non-structural internal walls.  
@@ -89,5 +78,17 @@ Originally, our home automation was built around **[openHAB](https://www.openhab
 - 💳 [Receipts & Purchases](https://drive.google.com/drive/folders/YOUR-GOOGLE-DRIVE-LINK-HERE)  
 
 ---  
+### **⚠️ Warnings**  
+- The **floor on the balcony** was installed without formal application to the housing community.  
+- However, the **heating cables and tiles** are laid on top of **Steni plates** and can be **easily removed if necessary**.  
+- The doorbell has been moved and hooked up to the smart home system without formal application. 
+- The drain pipe has been moved slightly, this allow us to put a bench straight to the wall
+- For rainy days or windful/chilly evenings you can cover the balcony, however this is against the new housing rules
+- After the drain pipes has been renewed we have not had any issuses with flushing, the steel main pipe can be accsessed in wall behind the corner cabinet in the master bedroom.
+- The bar is based on arduino with custom code. This has been working flawless.
+- The ventilation extract the air from the kitchen through a bypass channel, but air out is the same, i.e. this should be cleaned more often.
+- Speakers/amplfier in bathroom should be exchanged for better sound quality
+- There are several cables/empty pipes not in use for future extension 
 
+---
 This wiki will continue to evolve as we add more details and improvements. If you have any updates or suggestions, feel free to contribute! 🚀  
