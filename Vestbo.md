@@ -1,4 +1,5 @@
 # 🏡 Viktig nøkkelinformasjon
+We visited the flat in November 2012,  accepted the offer 3.1.2013  and moved in 12.02.2013
 
 ## 🏠 Aksjeboenhetsinformasjon
 
