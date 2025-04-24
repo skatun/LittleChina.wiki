@@ -2,7 +2,7 @@
 
 # **Renovation Schedule** 
 
-** Before pictures ** 
+## ** Before pictures ** 
 - Deksel Keystone
 - Lys over kjøkkenbenk
 - List mellom vitrine dører
@@ -16,7 +16,7 @@
 - Tømme boder
 
 
-** Before visning **
+## ** Before visning **
 - Lys brytere
 - Ledning smart panel
 - Intercom rele
@@ -26,7 +26,7 @@
 - Fikse gulv
 
 
-** Before sale **
+## ** Before sale **
 - Stikk kontakt
 - Sikringskap oversikt
 - Nedløpsrenne balkong
