@@ -32,6 +32,11 @@ We purchased the apartment in **January 2013** and have made several improvement
 📜 For detailed housing rules, see [housing Rules](Borettslaget).  
 
 ---  
+## ** Checks performed ***
+- Electrical from BKK 25.09.2019 - Minor adjustment corrected by BEA(Knekt deksel) Lukket 30.06.2020 av Geir Bø
+- Fire checkup from Patrick 24.03.2025
+- Våtromskontroll from  Olimb
+
 
 ## **🏗️ Construction & Soundproofing**  
 - **Floors:** Leveled with a **20mm Rockwool soundproof panel**, followed by **22mm plates**, **Depron insulation**, and **radiant heating**, finished with **1-strip parquet flooring**. Tiles in the kitchen, hallway, and bathroom.  
