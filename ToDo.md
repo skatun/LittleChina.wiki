@@ -1,39 +1,43 @@
 
 
-# **Renovation Schedule**  
-https://www.ifi.no/slik-gjor-du-panelplater-effektivt-om-til-slett-vegg
+# **Renovation Schedule** 
 
-| Day  | Date           | Task                              |
-|------|--------------|----------------------------------|
-| 0    | March 16th   | Arrival                          |
-| 1    | March 17th   | Sparkle (fill gaps & holes)      |
-| 2    | March 18th   | Sand wood, prepare windows       |
-| 3    | March 19th   | Glue tapet (wallpaper)           |
-| 4    | March 20th   | Apply silicone, mask, paint trim |
-| 5    | March 21st   | First layer of paint             |
-| 6    | March 22nd   | Finish painting                  |
-
-# Update
-overskap 81cm
-
-balkong invendig 56
-balkong innvendig 76.5
-
-korg 50cm
-bredde 57cm
-
-syvedør 65cm
+** Before pictures ** 
+- Deksel Keystone
+- Lys over kjøkkenbenk
+- List mellom vitrine dører
+- Smart panel døråpning
+- Deksler sladdebokser
+- Dusjdører
+- Benkeplate doskap
+- Baderomsmøbler
+- Røykvarsler på alle rom
+- List mellom skap bod
+- Tømme boder
 
 
+** Before visning **
+- Lys brytere
+- Ledning smart panel
+- Intercom rele
+- Gul lys stue
+- Ledlys soverom
+- Ledlys gang
+- Fikse gulv
 
-# To bring
-Meterstokk
-Limpistol
-Skuffe fronter
-Skuffe skinner
-Insert ikea
-Skrujern
-hullsag
+
+** Before sale **
+- Stikk kontakt
+- Sikringskap oversikt
+- Nedløpsrenne balkong
+- Barkskap koblingsboks
+- Ta ned ikea knekter
+- Vegglamper
+- Kjøkkenlampe
+
+
+
+
 
 
 # Master Bedroom
