@@ -4,13 +4,13 @@
 
 ## ** Before pictures ** 
 - Deksel Keystone
-- Lys over kjøkkenbenk
+- ~Lys over kjøkkenbenk~
 - List mellom vitrine dører
-- Smart panel døråpning
+- ~Smart panel døråpning~
 - Deksler sladdebokser
-- Dusjdører
-- Benkeplate doskap
-- Baderomsmøbler
+- ~Dusjdører~
+- ~Benkeplate doskap~
+- ~Baderomsmøbler~
 - Røykvarsler på alle rom
 - List mellom skap bod
 - Tømme boder
@@ -18,9 +18,9 @@
 
 ## ** Before visning **
 - Lys brytere
-- Ledning smart panel
+- ~Ledning smart panel~
 - Intercom rele
-- Gul lys stue
+- ~Gul lys stue~
 - Ledlys soverom
 - Ledlys gang
 - Fikse gulv
