@@ -25,7 +25,7 @@
 ## ** Before visning **
 - Lys brytere
 - ~Ledning smart panel~
-- Intercom rele
+- Intercom rele - fikser mandag
 - ~Gul lys stue~
 - Ledlys soverom
 - Ledlys gang
