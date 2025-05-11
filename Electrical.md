@@ -1,6 +1,32 @@
 # Electrical
 Everything is tried to run to the fusebox, this to avoid as much wireless equipment that requires battery change. The electrical system is approved by [Helland Elektro AS](https://github.com/skatun/LittleChina/tree/master/Electrical/elektroBevis.pdf). The power in is 40 A and the meter is located in the hallway, the new fusebox is located behind the mirror and can be open by carefully pulling out the clothe cabinet in the hallway.
 
+## Fuses
+All fuses are 16A with except of the one going to the oven top, which are 25A, the numbering of the fuses are as follows
+
+|SikringsNummer|Beskrivelse|Storrelse|
+|---|---|---|
+|1|Ikkje i bruk|16|
+|2|TV BOKS(Intern stikkkontakt)|16|
+|3|STEIKETOPP|25|
+|4|STIKK STOVE NORD & VEGG VED SPISEBORD|16|
+|5|STIKK STOVE VED TV & BAR|16|
+|6|KJØLESKAP|16|
+|7|STIKK BALKONG ENKEL|16|
+|8|STIKK GJESTE SOVEROM|16|
+|9|TØRKETROMMEL|16|
+|10|VASKEMASKIN|16|
+|11|VEGGLAMPER |16|
+|12|STIKK BAD|16|
+|13|OPPVASKMASKIN|16|
+|14|STIKK KJØKKENDISK|16|
+|15|VK GJESTE SOVEROM+KJØKKEN+GANG|16|
+|16|VK BAD+STOVE+MASTER SOVEROM|16|
+|17|STIKK BALKONG DOBBEL|16|
+|18|VENTILASJON & VVB|16|
+|19|MIKRO|16|
+|20|STRØMFORSYNING LAVVOLT, CONTROL PANEL|16| 
+
 ## Battery powered
 The battery powered devices are MiFlora plant sensors, Netatmo additional Indoor module(Guest and Master Bedroom)
 
@@ -16,9 +42,26 @@ more info [here](https://www.electronics-tutorials.ws/blog/convert-atx-psu-to-be
 |Red|5V|
 |Yellow|12V|
 
-All the cables are terminated at terminal blocks for easy access to power.
-## Lights
-The down lights are controlled by DMX and are described in detail here, the wall lights are 230V and controlled by relay, the hallway light, the aspirator light are 12V Led lights and the ledstrips are 12V except of the cloth hanger light ledstrip which is 5V. Ledstrips are programmed with Tasmota and integrated into Openhab by MQTT. If there is a power shortage the system can be run on 12 backup battery for quite some time.
+All cables are terminated at terminal blocks for easy access to power.
+
+## Lights Overview
+
+The lights are individually wired to the fuse box, but grouped here for clarity:
+
+### Living Areas
+- **Living Room (Stue):** 14 units — Rack B, slots 11–25
+- **Kitchen (Kjøkken):** 15 units — Rack A, slots 11–25
+- **Bar:** 6 units — Rack B, slots 1–10
+
+### Bedrooms & Bathrooms
+- **Bathroom (Bad):** 6 units — Rack A, slots 1–10
+- **Master Bedroom (Master soverom):** 9 units — Rack C, slots 1–10
+- **Guest Bedroom (Gjesterom):** 5 units — Rack B (slot range unspecified)
+
+### Other Areas
+- **Hallway (Gang):** 5 units — *Not installed*, planned for Rack C, slots 11–15
+- **Kitchen RGB Strip:** Rack C, slot 16
+
 
 
 ## Heating cables
@@ -52,33 +95,9 @@ The light switches are run with a 4 wire cable to the fuse-box, which means in t
 |SW5B|Hallway_Left_Contact |7|
 |SW6B|Hallway_Right_Contact|8|
 
-## Fuses
-All fuses are 16A with except of the one going to the oven top, which are 25A, the numbering of the fuses are as follows
 
-|SikringsNummer|Beskrivelse|Storrelse|
-|---|---|---|
-|1|Ikkje i bruk|16|
-|2|TV BOKS(Intern stikkkontakt)|16|
-|3|STEIKETOPP|25|
-|4|STIKK STOVE NORD & VEGG VED SPISEBORD|16|
-|5|STIKK STOVE VED TV & BAR|16|
-|6|KJØLESKAP|16|
-|7|STIKK BALKONG ENKEL|16|
-|8|STIKK GJESTE SOVEROM|16|
-|9|TØRKETROMMEL|16|
-|10|VASKEMASKIN|16|
-|11|VEGGLAMPER |16|
-|12|STIKK BAD|16|
-|13|OPPVASKMASKIN|16|
-|14|STIKK KJØKKENDISK|16|
-|15|VK MASTER SOVEROM+KJØKKEN+GANG|16|
-|16|VK BAD+STOVE+GJESTE SOVEROM|16|
-|17|STIKK BALKONG DOBBEL|16|
-|18|VENTILASJON & VVB|16|
-|19|MIKRO|16|
-|20|STRØMFORSYNING LAVVOLT|16| 
 
-STIKK MASTER SOVEROM
+
 ## Terminals
 As mentioned before some wiring are brought from the user to directly to terminals before routed to the controlling device, the overview of the terminals are as follows:
 
@@ -101,25 +120,7 @@ As mentioned before some wiring are brought from the user to directly to termina
 |15|||
 |16|VEGGLAMPE SIKRINGSKAP||
 
-## Relays
-|RelayNummer|GPIO|Terminal RPI|Terminal Fusebox
-|---|---|---|---|
-|1||-|
-|2|||
-|3|||
-|4|||
-|5|||
-|6|||
-|7|||
-|8||-|
-|9|||
-|10|||
-|11|||
-|12|||
-|13|||
-|14|||
-|15|||
-|16|||
+
 
 
 ## Phone
