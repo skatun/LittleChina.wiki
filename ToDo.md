@@ -7,7 +7,7 @@
 - ~Lys over kjøkkenbenk~
 - List mellom vitrine dører - fikser mandag. lengde 796mm
 - ~Smart panel døråpning~
-- Deksler sladdebokser - yulia
+- ~Deksler sladdebokser - yulia~
 - ~Dusjdører~
 - ~Benkeplate doskap~
 - ~Baderomsmøbler~
@@ -16,10 +16,10 @@
 - Tømme boder
 - Strømforsyning kjøkken- fikser mandag
 - Ventilator -fikser tirsdag
-- skap gang
+- ~skap gang~
 - keystone panel - fikser mandag
-- rist bad -fikser mandag
-- ledning soverom - yulia
+- ~rist bad -fikser mandag~
+- ~ledning soverom - yulia~
 
 
 ## ** Before visning **
@@ -33,7 +33,7 @@
 - koble vask bad - fikser på tirsdag
 - ledlys kjøkkenbenk
 - tettelist under dører - Yulia
-- silikon
+- ~silikon~
 
 
 ## ** Before sale **
