@@ -56,11 +56,10 @@ The lights are individually wired to the fuse box, but grouped here for clarity:
 ### Bedrooms & Bathrooms
 - **Bathroom (Bad):** 6 units — Rack A, slots 1–10
 - **Master Bedroom (Master soverom):** 9 units — Rack C, slots 1–10
-- **Guest Bedroom (Gjesterom):** 5 units — Rack B (slot range unspecified)
-
+- **Guest Bedroom (Gjesterom):** 5 units — Rack C slots 11-15
 ### Other Areas
-- **Hallway (Gang):** 5 units — *Not installed*, planned for Rack C, slots 11–15
-- **Kitchen RGB Strip:** Rack C, slot 16
+- **Hallway (Gang):** 5 units — *Not installed*, planned for Rack C, slots 16–20
+- **Kitchen RGB Strip:** Rack C, slot 21
 
 
 
