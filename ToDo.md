@@ -14,8 +14,8 @@
 - Røykvarsler på alle rom - mangler 3mm mutter, fikser på mandag
 - List mellom skap bod - fikser mandag
 - Tømme boder
-- Strømforsyning kjøkken- fikser mandag
-- Ventilator -fikser tirsdag
+- ~Strømforsyning kjøkken- fikser mandag~
+- ~Ventilator -fikser tirsdag~
 - ~skap gang~
 - keystone panel - fikser mandag
 - ~rist bad -fikser mandag~
