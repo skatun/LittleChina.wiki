@@ -17,9 +17,27 @@
 - ~Strømforsyning kjøkken- fikser mandag~
 - ~Ventilator -fikser tirsdag~
 - ~skap gang~
-- keystone panel - fikser mandag
+- ~keystone panel - fikser mandag~
 - ~rist bad -fikser mandag~
 - ~ledning soverom - yulia~
+- two switches
+- bryter panel gang
+- shelly input device
+- shelly device for vegglamper
+- shelly device for gang
+- male bar
+- jusetere bar dører
+- swappe kanel 1 styukk down light lite soverom
+- swappe kanel 2 stykk ledlight master bedroom
+- undersøke 2 lys stue
+- undersøke 3 lys master bedroom
+- feste shelly kontroller keystone/optional
+- deksler sikringskap
+- lodde ledlist master bedroom
+- lodde ledlys kjøkken
+- lodde ledlys kjøkken vifte
+
+
 
 
 ## ** Before visning **
@@ -31,9 +49,12 @@
 - Ledlys gang
 - Fikse gulv
 - koble vask bad - fikser på tirsdag
-- ledlys kjøkkenbenk
+- ~ledlys kjøkkenbenk~
 - tettelist under dører - Yulia
 - ~silikon~
+- døråpnere bad
+- sokkelist bad
+- glasshyller vitirneskap
 
 
 ## ** Before sale **
@@ -57,7 +78,7 @@
 * ~kutte 3cm av skuffer~
 * ~Installere skuffe åpnere~
 * Check soldering of light strip
-* Install drawers
+* ~Install drawers~
 * ~Fit window swill~
 * ~Add trim around window~
 * Glue/ Screw lid on night stand
@@ -107,7 +128,7 @@
 
 
 ## To Buy
-* glasshyller
+* ~glasshyller~
 
 # Balcony
 ## ToDo
