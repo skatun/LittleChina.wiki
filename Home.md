@@ -33,7 +33,7 @@ We purchased the apartment in **January 2013** and have made several improvement
 
 --- 
  
-## ** Checks performed **
+## **Checks performed**
 - Electrical from BKK 25.09.2019 - Minor adjustment corrected by BEA(Knekt deksel) Lukket 30.06.2020 av [Geir Bø](https://github.com/skatun/LittleChina/tree/master/CheckUp/BKK.pdf)
 - Fire checkup from Patrick 24.03.2025
 - Våtromskontroll from  [Olimb](https://github.com/skatun/LittleChina/tree/master/CheckUp/Olimb.pdf)
