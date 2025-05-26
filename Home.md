@@ -12,7 +12,7 @@ Our flat is a **3-room apartment** with a total area of **71 sqm**. Additionally
 ---  
 
 # **Home Construction & Systems Overview**  
-Our home has been carefully designed with soundproofing and thermal comfort in mind.  Enova has it energi marking C, see [here](Ihttps://github.com/skatun/LittleChina/blob/master/EnergiMerking/Energiattest_A2016-687382_Dato_20160803_Adresse_Kristofer%20jansonvei%2035.pdf)
+Our home has been carefully designed with soundproofing and thermal comfort in mind.  Enova has it energi marking C, see [here](https://github.com/skatun/LittleChina/blob/master/EnergiMerking/Energiattest_A2016-687382_Dato_20160803_Adresse_Kristofer%20jansonvei%2035.pdf)
 
 ---  
 
@@ -31,12 +31,14 @@ We purchased the apartment in **January 2013** and have made several improvement
 
 📜 For detailed housing rules, see [housing Rules](Borettslaget).  
 
----  
+--- 
+ 
 ## ** Checks performed ***
 - Electrical from BKK 25.09.2019 - Minor adjustment corrected by BEA(Knekt deksel) Lukket 30.06.2020 av [Geir Bø](https://github.com/skatun/LittleChina/tree/master/CheckUp/BKK.pdf)
 - Fire checkup from Patrick 24.03.2025
 - Våtromskontroll from  [Olimb](https://github.com/skatun/LittleChina/tree/master/CheckUp/Olimb.pdf)
 
+--- 
 
 ## **🏗️ Construction & Soundproofing**  
 - **Floors:** Leveled with a **20mm Rockwool soundproof panel**, followed by **22mm plates**, **Depron insulation**, and **radiant heating**, finished with **1-strip parquet flooring**. Tiles in the kitchen, hallway, and bathroom.  
