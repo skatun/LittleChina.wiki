@@ -27,10 +27,10 @@
 - shelly device for gang
 - male bar
 - jusetere bar dører
-- swappe kanel 1 styukk down light lite soverom
-- swappe kanel 2 stykk ledlight master bedroom
-- undersøke 2 lys stue
-- undersøke 3 lys master bedroom
+- ~swappe kanel 1 styukk down light lite soverom~
+- ~swappe kanel 2 stykk ledlight master bedroom~
+- ~undersøke 2 lys stue~
+- ~undersøke 3 lys master bedroom~
 - feste shelly kontroller keystone/optional
 - deksler sikringskap
 - lodde ledlist master bedroom
