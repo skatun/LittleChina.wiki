@@ -35,20 +35,17 @@ We purchased the apartment in **January 2013** and have made several improvement
 ---
 
 ## **Checks Performed**
-- ✅ **Electrical Inspection** by **BKK** on *25.09.2019* – minor issue (broken cover) corrected by **BEA**, closed on *30.06.2020* by [Geir Bø](https://github.com/skatun/LittleChina/tree/master/CheckUp/BKK.pdf)  
-  ![BKK Inspection](https://github.com/skatun/LittleChina/raw/master/CheckUp/BKK.pdf)
+- ✅ **Electrical Inspection** by **BKK** on *25.09.2019* – minor issue (broken cover) corrected by **BEA**, closed on *30.06.2020* by ** Geir Bø– [View Certificate](https://github.com/skatun/LittleChina/tree/master/CheckUp/BKK.pdf)  
   
 - 📄 **Electrical Declaration** by **Helland Elektro** (*02.12.2019*) – [View Certificate](https://github.com/skatun/LittleChina/tree/master/CheckUp/elektroBevis.pdf)  
-  ![Electrical Certificate](https://github.com/skatun/LittleChina/raw/master/CheckUp/elektroBevis.pdf)
+
   
 - 🔥 **Fire Safety Check** by *Patrick* on *24.03.2025* – [View Report](https://github.com/skatun/LittleChina/tree/master/CheckUp/brannvesen.jpg)  
-  ![Fire Report](https://github.com/skatun/LittleChina/raw/master/CheckUp/brannvesen.jpg)
-
+ 
 - 🚿 **Wet Room Inspection** by **Olimb** – [View Report](https://github.com/skatun/LittleChina/tree/master/CheckUp/Olimb.pdf)  
-  ![Wet Room](https://github.com/skatun/LittleChina/raw/master/CheckUp/Olimb.pdf)
-
+ 
 - 🧾 **Condition Report** (*03.06.2025*) by **TakstKontoret – Øistein Fotland AS** – [View Report](https://github.com/skatun/LittleChina/tree/master/CheckUp/Tilstandsrapport_18744-1278_1.pdf)  
-  ![Condition Report](https://github.com/skatun/LittleChina/raw/master/CheckUp/Tilstandsrapport_18744-1278_1.pdf)
+
 
 ---
 
