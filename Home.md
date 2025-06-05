@@ -22,23 +22,36 @@ We purchased the apartment in **January 2013** and have made several improvement
 
 
 ### **Contractors**
-- Leigland Bygg AS approved the removal of the non-structural internal walls, and approved by Vestbo(see email from Sissel Urdal 2 January 2013)  
-- Dankertsen Byggservice was the consultant for soundproofing.  
-- 🛠️ Kjell Sunde carried out all VVS (plumbing) work.  
-- ⚡ Helland Elektro carried out the electrical work.  
-- 🌬️ I Bjørø Kobber & Blikk AS handled the ventilation work.  
-- 🏡 MK Products AS performed the smart home integration with OpenHAB (now removed but easy to set up again for a new owner).  
+- 🧱 **Leigland Bygg AS** approved the removal of non-structural internal walls, with final approval from **Vestbo** (see email from *Sissel Urdal*, dated January 2, 2013).  
+- 🔇 **Dankertsen Byggservice** served as the **soundproofing consultant**.  
+- 🛠️ **Kjell Sunde** performed all **VVS (plumbing)** work.  
+- ⚡ **Helland Elektro** completed all **electrical installations** (*02.12.2019*).  
+- 🌬️ **I. Bjørø Kobber & Blikk AS** handled the **ventilation** system.  
+- 🏡 **MK Products AS** integrated the **smart home system** using OpenHAB *(now removed, but easy to reconfigure)*.  
+- 🔥 **Smart Varme** installed the **fireplace**.
 
-📜 For detailed housing rules, see [housing Rules](Borettslaget).  
+📜 For detailed housing rules, see [Housing Rules](Borettslaget).  
 
---- 
- 
-## **Checks performed**
-- Electrical from BKK 25.09.2019 - Minor adjustment corrected by BEA(Knekt deksel) Lukket 30.06.2020 av [Geir Bø](https://github.com/skatun/LittleChina/tree/master/CheckUp/BKK.pdf)
-- Fire checkup from Patrick 24.03.2025
-- Våtromskontroll from  [Olimb](https://github.com/skatun/LittleChina/tree/master/CheckUp/Olimb.pdf)
+---
 
---- 
+## **Checks Performed**
+- ✅ **Electrical Inspection** by **BKK** on *25.09.2019* – minor issue (broken cover) corrected by **BEA**, closed on *30.06.2020* by [Geir Bø](https://github.com/skatun/LittleChina/tree/master/CheckUp/BKK.pdf)  
+  ![BKK Inspection](https://github.com/skatun/LittleChina/raw/master/CheckUp/BKK.pdf)
+  
+- 📄 **Electrical Declaration** by **Helland Elektro** (*02.12.2019*) – [View Certificate](https://github.com/skatun/LittleChina/tree/master/CheckUp/elektroBevis.pdf)  
+  ![Electrical Certificate](https://github.com/skatun/LittleChina/raw/master/CheckUp/elektroBevis.pdf)
+  
+- 🔥 **Fire Safety Check** by *Patrick* on *24.03.2025* – [View Report](https://github.com/skatun/LittleChina/tree/master/CheckUp/brannvesen.jpg)  
+  ![Fire Report](https://github.com/skatun/LittleChina/raw/master/CheckUp/brannvesen.jpg)
+
+- 🚿 **Wet Room Inspection** by **Olimb** – [View Report](https://github.com/skatun/LittleChina/tree/master/CheckUp/Olimb.pdf)  
+  ![Wet Room](https://github.com/skatun/LittleChina/raw/master/CheckUp/Olimb.pdf)
+
+- 🧾 **Condition Report** (*03.06.2025*) by **TakstKontoret – Øistein Fotland AS** – [View Report](https://github.com/skatun/LittleChina/tree/master/CheckUp/Tilstandsrapport_18744-1278_1.pdf)  
+  ![Condition Report](https://github.com/skatun/LittleChina/raw/master/CheckUp/Tilstandsrapport_18744-1278_1.pdf)
+
+---
+
 
 ## **🏗️ Construction & Soundproofing**  
 - **Floors:** Leveled with a **20mm Rockwool soundproof panel**, followed by **22mm plates**, **Depron insulation**, and **radiant heating**, finished with **1-strip parquet flooring**. Tiles in the kitchen, hallway, and bathroom.  
